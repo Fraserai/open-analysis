@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-12",
-  "generated_at": "2026-12-12T12:17:03+11:00",
+  "snapshot_date": "2026-12-13",
+  "generated_at": "2026-12-13T10:48:21+11:00",
   "phase": 1,
   "scope_note": "Every value carries a scope. 'global' means the figure is not specific to Australia: a worldwide list price or benchmark, shown in AUD. Nothing in Phase 1 is measured in Australia.",
   "fx": {
     "aud_usd": 0.6494,
     "usd_to_aud": 1.539883,
     "rate_date": "2026-12-11",
-    "days_old": 1,
+    "days_old": 2,
     "method": "rba_f11.1_csv",
     "description": "A$1 = USD, RBA 4pm Sydney representative rate. AUD = USD / aud_usd.",
     "source": "Reserve Bank of Australia",
@@ -1109,24 +1109,6 @@
           },
           {
             "gateway": "openrouter",
-            "provider": "Google AI Studio",
-            "tag": "google-ai-studio",
-            "input_usd_per_1m": 3.0,
-            "output_usd_per_1m": 15.0,
-            "discount": 0,
-            "quantization": "unknown"
-          },
-          {
-            "gateway": "openrouter",
-            "provider": "Google",
-            "tag": "google-vertex/global",
-            "input_usd_per_1m": 3.0,
-            "output_usd_per_1m": 15.0,
-            "discount": 0,
-            "quantization": "unknown"
-          },
-          {
-            "gateway": "openrouter",
             "provider": "Google",
             "tag": "google-vertex/global/priority",
             "input_usd_per_1m": 5.4,
@@ -1427,6 +1409,15 @@
             "tag": "google-ai-studio/flex",
             "input_usd_per_1m": 2.0,
             "output_usd_per_1m": 10.0,
+            "discount": 0,
+            "quantization": "unknown"
+          },
+          {
+            "gateway": "openrouter",
+            "provider": "Google",
+            "tag": "google-vertex/global",
+            "input_usd_per_1m": 4.0,
+            "output_usd_per_1m": 20.0,
             "discount": 0,
             "quantization": "unknown"
           },
@@ -1771,6 +1762,15 @@
             "gateway": "openrouter",
             "provider": "Amazon Bedrock",
             "tag": "amazon-bedrock/global",
+            "input_usd_per_1m": 10.0,
+            "output_usd_per_1m": 50.0,
+            "discount": 0,
+            "quantization": "unknown"
+          },
+          {
+            "gateway": "openrouter",
+            "provider": "Azure",
+            "tag": "azure",
             "input_usd_per_1m": 10.0,
             "output_usd_per_1m": 50.0,
             "discount": 0,
@@ -3355,21 +3355,21 @@
           },
           {
             "gateway": "openrouter",
-            "provider": "Particle AI",
-            "tag": "particle-ai/mxfp4",
-            "input_usd_per_1m": 1.4500000000000002,
-            "output_usd_per_1m": 7.25,
+            "provider": "Morph",
+            "tag": "morph/fp8",
+            "input_usd_per_1m": 1.613,
+            "output_usd_per_1m": 10.558,
             "discount": 0,
-            "quantization": "mxfp4"
+            "quantization": "fp8"
           },
           {
             "gateway": "openrouter",
-            "provider": "Morph",
-            "tag": "morph/fp8",
-            "input_usd_per_1m": 1.567,
-            "output_usd_per_1m": 10.258000000000001,
+            "provider": "Particle AI",
+            "tag": "particle-ai/mxfp4",
+            "input_usd_per_1m": 1.691,
+            "output_usd_per_1m": 8.457,
             "discount": 0,
-            "quantization": "fp8"
+            "quantization": "mxfp4"
           },
           {
             "gateway": "openrouter",
@@ -3423,15 +3423,6 @@
             "input_usd_per_1m": 1.7999999999999998,
             "output_usd_per_1m": 9.0,
             "discount": 0,
-            "quantization": "mxfp4"
-          },
-          {
-            "gateway": "openrouter",
-            "provider": "PrimaLabs",
-            "tag": "primalabs/mxfp4",
-            "input_usd_per_1m": 1.9,
-            "output_usd_per_1m": 9.5,
-            "discount": 0.05,
             "quantization": "mxfp4"
           },
           {
@@ -3508,6 +3499,15 @@
           },
           {
             "gateway": "openrouter",
+            "provider": "PrimaLabs",
+            "tag": "primalabs/mxfp4",
+            "input_usd_per_1m": 2.0,
+            "output_usd_per_1m": 10.0,
+            "discount": 0,
+            "quantization": "mxfp4"
+          },
+          {
+            "gateway": "openrouter",
             "provider": "Modal",
             "tag": "modal/mxfp4",
             "input_usd_per_1m": 2.0,
@@ -3573,8 +3573,8 @@
             "gateway": "openrouter",
             "provider": "InferenceNet",
             "tag": "inference-net/us/fast",
-            "input_usd_per_1m": 2.7,
-            "output_usd_per_1m": 13.5,
+            "input_usd_per_1m": 2.9699999999999998,
+            "output_usd_per_1m": 14.85,
             "discount": 0,
             "quantization": "mxfp4"
           },
@@ -3582,8 +3582,8 @@
             "gateway": "openrouter",
             "provider": "InferenceNet",
             "tag": "inference-net/fast",
-            "input_usd_per_1m": 2.7,
-            "output_usd_per_1m": 13.5,
+            "input_usd_per_1m": 2.9699999999999998,
+            "output_usd_per_1m": 14.85,
             "discount": 0,
             "quantization": "mxfp4"
           },
@@ -3591,8 +3591,8 @@
             "gateway": "openrouter",
             "provider": "Particle AI",
             "tag": "particle-ai/mxfp4/fast",
-            "input_usd_per_1m": 3.4,
-            "output_usd_per_1m": 15.0,
+            "input_usd_per_1m": 3.294,
+            "output_usd_per_1m": 14.58,
             "discount": 0,
             "quantization": "mxfp4"
           },
@@ -4233,13 +4233,13 @@
         "free": false,
         "source": "vercel",
         "cheapest_available": {
-          "input_per_1m": 2.1558,
-          "output_per_1m": 6.7755,
-          "blended_3to1_per_1m": 3.3107,
-          "input_usd_per_1m": 1.4,
-          "output_usd_per_1m": 4.4,
-          "gateway": "vercel",
-          "provider": "baseten",
+          "input_per_1m": 1.8479,
+          "output_per_1m": 6.1595,
+          "blended_3to1_per_1m": 2.9258,
+          "input_usd_per_1m": 1.2,
+          "output_usd_per_1m": 4.0,
+          "gateway": "openrouter",
+          "provider": "PrimeIntellect",
           "quantization": "unknown"
         },
         "cheapest_quantized": {
@@ -4366,10 +4366,10 @@
           },
           {
             "gateway": "openrouter",
-            "provider": "Baidu",
-            "tag": "baidu",
-            "input_usd_per_1m": 1.4,
-            "output_usd_per_1m": 4.4,
+            "provider": "PrimeIntellect",
+            "tag": "primeintellect",
+            "input_usd_per_1m": 1.2,
+            "output_usd_per_1m": 4.0,
             "discount": 0,
             "quantization": "unknown"
           },
@@ -4636,15 +4636,15 @@
           "quantization": "unknown"
         },
         "cheapest_quantized": {
-          "input_per_1m": 1.178,
-          "output_per_1m": 3.6726,
-          "blended_3to1_per_1m": 1.8017,
-          "input_usd_per_1m": 0.765,
-          "output_usd_per_1m": 2.385,
+          "input_per_1m": 0.9817,
+          "output_per_1m": 3.0605,
+          "blended_3to1_per_1m": 1.5014,
+          "input_usd_per_1m": 0.6375,
+          "output_usd_per_1m": 1.9875,
           "gateway": "openrouter",
           "provider": "Chutes",
           "quantization": "mxfp4",
-          "discount": 0.1
+          "discount": 0.25
         },
         "by_source": {
           "vercel": {
@@ -4750,18 +4750,9 @@
             "gateway": "openrouter",
             "provider": "Chutes",
             "tag": "chutes/mxfp4",
-            "input_usd_per_1m": 0.765,
-            "output_usd_per_1m": 2.3850000000000002,
-            "discount": 0.1,
-            "quantization": "mxfp4"
-          },
-          {
-            "gateway": "openrouter",
-            "provider": "Doubleword",
-            "tag": "doubleword/mxfp4",
-            "input_usd_per_1m": 0.7999999999999999,
-            "output_usd_per_1m": 2.4,
-            "discount": 0,
+            "input_usd_per_1m": 0.6375000000000001,
+            "output_usd_per_1m": 1.9875,
+            "discount": 0.25,
             "quantization": "mxfp4"
           },
           {
@@ -4770,6 +4761,15 @@
             "tag": "relace/mxfp4",
             "input_usd_per_1m": 0.7999999999999999,
             "output_usd_per_1m": 2.5,
+            "discount": 0,
+            "quantization": "mxfp4"
+          },
+          {
+            "gateway": "openrouter",
+            "provider": "Doubleword",
+            "tag": "doubleword/mxfp4",
+            "input_usd_per_1m": 0.84,
+            "output_usd_per_1m": 2.52,
             "discount": 0,
             "quantization": "mxfp4"
           },
@@ -4784,10 +4784,19 @@
           },
           {
             "gateway": "openrouter",
+            "provider": "PrimaLabs",
+            "tag": "primalabs/mxfp4",
+            "input_usd_per_1m": 0.95,
+            "output_usd_per_1m": 2.8499999999999996,
+            "discount": 0.05,
+            "quantization": "mxfp4"
+          },
+          {
+            "gateway": "openrouter",
             "provider": "InferenceNet",
             "tag": "inference-net/mxfp4/us",
-            "input_usd_per_1m": 0.8999999999999999,
-            "output_usd_per_1m": 2.7,
+            "input_usd_per_1m": 0.9900000000000001,
+            "output_usd_per_1m": 2.9699999999999998,
             "discount": 0,
             "quantization": "mxfp4"
           },
@@ -4795,18 +4804,9 @@
             "gateway": "openrouter",
             "provider": "InferenceNet",
             "tag": "inference-net/mxfp4",
-            "input_usd_per_1m": 0.8999999999999999,
-            "output_usd_per_1m": 2.7,
+            "input_usd_per_1m": 0.9900000000000001,
+            "output_usd_per_1m": 2.9699999999999998,
             "discount": 0,
-            "quantization": "mxfp4"
-          },
-          {
-            "gateway": "openrouter",
-            "provider": "PrimaLabs",
-            "tag": "primalabs/mxfp4",
-            "input_usd_per_1m": 0.95,
-            "output_usd_per_1m": 2.8499999999999996,
-            "discount": 0.05,
             "quantization": "mxfp4"
           },
           {
@@ -5861,9 +5861,9 @@
             "blended_aud_per_1m": 0.8084
           },
           "openrouter": {
-            "input_usd_per_1m": 0.045,
-            "output_usd_per_1m": 0.25,
-            "blended_aud_per_1m": 0.1482
+            "input_usd_per_1m": 0.15,
+            "output_usd_per_1m": 0.6,
+            "blended_aud_per_1m": 0.4042
           }
         }
       },
@@ -6110,6 +6110,15 @@
           },
           {
             "gateway": "openrouter",
+            "provider": "Relace",
+            "tag": "relace/prime",
+            "input_usd_per_1m": 0.02,
+            "output_usd_per_1m": 0.5,
+            "discount": 0,
+            "quantization": "fp4"
+          },
+          {
+            "gateway": "openrouter",
             "provider": "Sail Research",
             "tag": "sail-research/fp4/us",
             "input_usd_per_1m": 0.026000000000000002,
@@ -6236,6 +6245,15 @@
           },
           {
             "gateway": "openrouter",
+            "provider": "StepFun",
+            "tag": "stepfun/fp8",
+            "input_usd_per_1m": 0.075,
+            "output_usd_per_1m": 0.3,
+            "discount": 0.75,
+            "quantization": "fp8"
+          },
+          {
+            "gateway": "openrouter",
             "provider": "StreamLake",
             "tag": "streamlake/fp8",
             "input_usd_per_1m": 0.075,
@@ -6263,19 +6281,37 @@
           },
           {
             "gateway": "openrouter",
+            "provider": "Baidu",
+            "tag": "baidu/fp8",
+            "input_usd_per_1m": 0.0798,
+            "output_usd_per_1m": 0.32205,
+            "discount": 0.715,
+            "quantization": "fp8"
+          },
+          {
+            "gateway": "openrouter",
             "provider": "Relace",
             "tag": "relace/fp4",
             "input_usd_per_1m": 0.08,
-            "output_usd_per_1m": 0.33,
+            "output_usd_per_1m": 0.09999999999999999,
             "discount": 0,
             "quantization": "fp4"
           },
           {
             "gateway": "openrouter",
+            "provider": "Alibaba",
+            "tag": "alibaba",
+            "input_usd_per_1m": 0.08460000000000001,
+            "output_usd_per_1m": 0.339,
+            "discount": 0,
+            "quantization": "unknown"
+          },
+          {
+            "gateway": "openrouter",
             "provider": "InferenceNet",
             "tag": "inference-net/us",
-            "input_usd_per_1m": 0.08,
-            "output_usd_per_1m": 0.635,
+            "input_usd_per_1m": 0.088,
+            "output_usd_per_1m": 0.6980000000000001,
             "discount": 0,
             "quantization": "fp8"
           },
@@ -6283,8 +6319,8 @@
             "gateway": "openrouter",
             "provider": "InferenceNet",
             "tag": "inference-net/fp8",
-            "input_usd_per_1m": 0.08,
-            "output_usd_per_1m": 0.635,
+            "input_usd_per_1m": 0.088,
+            "output_usd_per_1m": 0.6980000000000001,
             "discount": 0,
             "quantization": "fp8"
           },
@@ -6326,30 +6362,12 @@
           },
           {
             "gateway": "openrouter",
-            "provider": "StepFun",
-            "tag": "stepfun/fp8",
-            "input_usd_per_1m": 0.105,
-            "output_usd_per_1m": 0.42,
-            "discount": 0.65,
-            "quantization": "fp8"
-          },
-          {
-            "gateway": "openrouter",
             "provider": "River",
             "tag": "river",
             "input_usd_per_1m": 0.12,
             "output_usd_per_1m": 0.48,
             "discount": 0,
             "quantization": "unknown"
-          },
-          {
-            "gateway": "openrouter",
-            "provider": "Baidu",
-            "tag": "baidu/fp8",
-            "input_usd_per_1m": 0.14980000000000002,
-            "output_usd_per_1m": 0.60455,
-            "discount": 0.465,
-            "quantization": "fp8"
           },
           {
             "gateway": "openrouter",
@@ -6398,12 +6416,12 @@
           },
           {
             "gateway": "openrouter",
-            "provider": "Alibaba",
-            "tag": "alibaba",
-            "input_usd_per_1m": 0.1698,
-            "output_usd_per_1m": 0.6786,
+            "provider": "Doubleword",
+            "tag": "doubleword/fp8",
+            "input_usd_per_1m": 0.18,
+            "output_usd_per_1m": 0.72,
             "discount": 0,
-            "quantization": "unknown"
+            "quantization": "fp8"
           },
           {
             "gateway": "openrouter",
@@ -6497,15 +6515,6 @@
           },
           {
             "gateway": "openrouter",
-            "provider": "Doubleword",
-            "tag": "doubleword/fp8",
-            "input_usd_per_1m": 0.28,
-            "output_usd_per_1m": 1.12,
-            "discount": 0,
-            "quantization": "fp8"
-          },
-          {
-            "gateway": "openrouter",
             "provider": "Google",
             "tag": "google-vertex/global",
             "input_usd_per_1m": 0.3,
@@ -6569,6 +6578,15 @@
           },
           {
             "gateway": "openrouter",
+            "provider": "BaseTen",
+            "tag": "baseten",
+            "input_usd_per_1m": 0.3,
+            "output_usd_per_1m": 1.2,
+            "discount": 0,
+            "quantization": "unknown"
+          },
+          {
+            "gateway": "openrouter",
             "provider": "Parasail",
             "tag": "parasail/fp8",
             "input_usd_per_1m": 0.3,
@@ -6582,15 +6600,6 @@
             "tag": "together/us",
             "input_usd_per_1m": 0.375,
             "output_usd_per_1m": 1.5,
-            "discount": 0,
-            "quantization": "unknown"
-          },
-          {
-            "gateway": "openrouter",
-            "provider": "BaseTen",
-            "tag": "baseten",
-            "input_usd_per_1m": 0.39,
-            "output_usd_per_1m": 1.56,
             "discount": 0,
             "quantization": "unknown"
           },
@@ -7808,6 +7817,15 @@
           },
           {
             "gateway": "openrouter",
+            "provider": "Google",
+            "tag": "google-vertex/global/flex",
+            "input_usd_per_1m": 0.375,
+            "output_usd_per_1m": 1.875,
+            "discount": 0.5,
+            "quantization": "unknown"
+          },
+          {
+            "gateway": "openrouter",
             "provider": "Google AI Studio",
             "tag": "google-ai-studio",
             "input_usd_per_1m": 0.75,
@@ -7949,24 +7967,6 @@
             "inference_regions": [
               "us"
             ]
-          },
-          {
-            "gateway": "openrouter",
-            "provider": "xAI",
-            "tag": "xai/zdr",
-            "input_usd_per_1m": 2.0,
-            "output_usd_per_1m": 6.0,
-            "discount": 0,
-            "quantization": "unknown"
-          },
-          {
-            "gateway": "openrouter",
-            "provider": "xAI",
-            "tag": "xai",
-            "input_usd_per_1m": 2.0,
-            "output_usd_per_1m": 6.0,
-            "discount": 0,
-            "quantization": "unknown"
           },
           {
             "gateway": "openrouter",
@@ -8467,6 +8467,15 @@
             "output_usd_per_1m": 0.87,
             "discount": 0,
             "quantization": "fp8"
+          },
+          {
+            "gateway": "openrouter",
+            "provider": "PrimaLabs",
+            "tag": "primalabs/fp8",
+            "input_usd_per_1m": 2.64,
+            "output_usd_per_1m": 5.28,
+            "discount": 0,
+            "quantization": "fp8"
           }
         ]
       },
@@ -8507,21 +8516,21 @@
         "free": false,
         "source": "vercel",
         "cheapest_available": {
-          "input_per_1m": 0.154,
-          "output_per_1m": 0.7699,
-          "blended_3to1_per_1m": 0.308,
-          "input_usd_per_1m": 0.1,
-          "output_usd_per_1m": 0.5,
-          "gateway": "vercel",
-          "provider": "inference-net",
+          "input_per_1m": 0.1155,
+          "output_per_1m": 0.462,
+          "blended_3to1_per_1m": 0.2021,
+          "input_usd_per_1m": 0.075,
+          "output_usd_per_1m": 0.3,
+          "gateway": "openrouter",
+          "provider": "Minimax",
           "quantization": "unknown"
         },
         "cheapest_quantized": {
-          "input_per_1m": 0.077,
-          "output_per_1m": 0.1848,
-          "blended_3to1_per_1m": 0.1039,
-          "input_usd_per_1m": 0.05,
-          "output_usd_per_1m": 0.12,
+          "input_per_1m": 0.154,
+          "output_per_1m": 0.4312,
+          "blended_3to1_per_1m": 0.2233,
+          "input_usd_per_1m": 0.1,
+          "output_usd_per_1m": 0.28,
           "gateway": "openrouter",
           "provider": "Doubleword",
           "quantization": "nvfp4"
@@ -8533,10 +8542,9 @@
             "blended_aud_per_1m": 0.4042
           },
           "openrouter": {
-            "input_usd_per_1m": 0.3,
-            "output_usd_per_1m": 1.2,
-            "blended_aud_per_1m": 0.8084,
-            "discount_removed": 0.5
+            "input_usd_per_1m": 0.075,
+            "output_usd_per_1m": 0.3,
+            "blended_aud_per_1m": 0.2021
           }
         }
       },
@@ -8631,10 +8639,19 @@
           },
           {
             "gateway": "openrouter",
+            "provider": "Minimax",
+            "tag": "minimax",
+            "input_usd_per_1m": 0.075,
+            "output_usd_per_1m": 0.3,
+            "discount": 0,
+            "quantization": "unknown"
+          },
+          {
+            "gateway": "openrouter",
             "provider": "Doubleword",
             "tag": "doubleword/nvfp4",
-            "input_usd_per_1m": 0.049999999999999996,
-            "output_usd_per_1m": 0.12,
+            "input_usd_per_1m": 0.09999999999999999,
+            "output_usd_per_1m": 0.28,
             "discount": 0,
             "quantization": "nvfp4"
           },
@@ -8723,15 +8740,6 @@
             "gateway": "openrouter",
             "provider": "Together",
             "tag": "together",
-            "input_usd_per_1m": 0.15,
-            "output_usd_per_1m": 0.6,
-            "discount": 0,
-            "quantization": "unknown"
-          },
-          {
-            "gateway": "openrouter",
-            "provider": "Minimax",
-            "tag": "minimax",
             "input_usd_per_1m": 0.15,
             "output_usd_per_1m": 0.6,
             "discount": 0,
@@ -9415,15 +9423,6 @@
           },
           {
             "gateway": "openrouter",
-            "provider": "OpenInference",
-            "tag": "open-inference/fp4",
-            "input_usd_per_1m": 0.075,
-            "output_usd_per_1m": 0.25,
-            "discount": 0,
-            "quantization": "fp4"
-          },
-          {
-            "gateway": "openrouter",
             "provider": "Near AI",
             "tag": "near-ai/fp8",
             "input_usd_per_1m": 0.08,
@@ -9640,15 +9639,6 @@
           },
           {
             "gateway": "openrouter",
-            "provider": "BaseTen",
-            "tag": "baseten/fp8",
-            "input_usd_per_1m": 0.15,
-            "output_usd_per_1m": 0.5,
-            "discount": 0,
-            "quantization": "fp8"
-          },
-          {
-            "gateway": "openrouter",
             "provider": "Venice",
             "tag": "venice",
             "input_usd_per_1m": 0.15,
@@ -9709,6 +9699,15 @@
             "output_usd_per_1m": 0.625,
             "discount": 0,
             "quantization": "fp4"
+          },
+          {
+            "gateway": "openrouter",
+            "provider": "BaseTen",
+            "tag": "baseten/fp8",
+            "input_usd_per_1m": 0.195,
+            "output_usd_per_1m": 0.65,
+            "discount": 0,
+            "quantization": "fp8"
           },
           {
             "gateway": "openrouter",
@@ -10122,21 +10121,21 @@
           },
           {
             "gateway": "openrouter",
+            "provider": "Chutes",
+            "tag": "chutes/fp4",
+            "input_usd_per_1m": 0.029,
+            "output_usd_per_1m": 0.175,
+            "discount": 0,
+            "quantization": "fp4"
+          },
+          {
+            "gateway": "openrouter",
             "provider": "PrimeIntellect",
             "tag": "primeintellect/flex",
             "input_usd_per_1m": 0.03,
             "output_usd_per_1m": 0.18,
             "discount": 0,
             "quantization": "fp8"
-          },
-          {
-            "gateway": "openrouter",
-            "provider": "Chutes",
-            "tag": "chutes/fp4",
-            "input_usd_per_1m": 0.039,
-            "output_usd_per_1m": 0.29,
-            "discount": 0,
-            "quantization": "fp4"
           },
           {
             "gateway": "openrouter",
@@ -10159,11 +10158,11 @@
           {
             "gateway": "openrouter",
             "provider": "DeepInfra",
-            "tag": "deepinfra/bf16",
+            "tag": "deepinfra/fp4",
             "input_usd_per_1m": 0.06,
             "output_usd_per_1m": 0.36,
             "discount": 0,
-            "quantization": "bf16"
+            "quantization": "fp4"
           },
           {
             "gateway": "openrouter",
@@ -10196,6 +10195,15 @@
             "gateway": "openrouter",
             "provider": "PrimeIntellect",
             "tag": "primeintellect/fp8",
+            "input_usd_per_1m": 0.06,
+            "output_usd_per_1m": 0.36,
+            "discount": 0,
+            "quantization": "fp8"
+          },
+          {
+            "gateway": "openrouter",
+            "provider": "Morph",
+            "tag": "morph/fp8",
             "input_usd_per_1m": 0.06,
             "output_usd_per_1m": 0.36,
             "discount": 0,
@@ -10994,6 +11002,24 @@
           },
           {
             "gateway": "openrouter",
+            "provider": "Alibaba",
+            "tag": "alibaba",
+            "input_usd_per_1m": 0.5808,
+            "output_usd_per_1m": 1.7424,
+            "discount": 0,
+            "quantization": "unknown"
+          },
+          {
+            "gateway": "openrouter",
+            "provider": "Alibaba",
+            "tag": "alibaba/us-east-1",
+            "input_usd_per_1m": 0.66,
+            "output_usd_per_1m": 1.9800000000000002,
+            "discount": 0,
+            "quantization": "unknown"
+          },
+          {
+            "gateway": "openrouter",
             "provider": "DeepSeek",
             "tag": "deepseek",
             "input_usd_per_1m": 0.66,
@@ -11039,15 +11065,6 @@
           },
           {
             "gateway": "openrouter",
-            "provider": "Alibaba",
-            "tag": "alibaba",
-            "input_usd_per_1m": 1.122,
-            "output_usd_per_1m": 3.366,
-            "discount": 0,
-            "quantization": "unknown"
-          },
-          {
-            "gateway": "openrouter",
             "provider": "DeepInfra",
             "tag": "deepinfra/fp8",
             "input_usd_per_1m": 1.3,
@@ -11072,15 +11089,6 @@
             "output_usd_per_1m": 3.9600000000000004,
             "discount": 0,
             "quantization": "fp4"
-          },
-          {
-            "gateway": "openrouter",
-            "provider": "Alibaba",
-            "tag": "alibaba/us-east-1",
-            "input_usd_per_1m": 1.32,
-            "output_usd_per_1m": 3.9600000000000004,
-            "discount": 0,
-            "quantization": "unknown"
           },
           {
             "gateway": "openrouter",
@@ -11264,22 +11272,22 @@
         "free": false,
         "source": "vercel",
         "cheapest_available": {
-          "input_per_1m": 0.6345,
-          "output_per_1m": 1.269,
-          "blended_3to1_per_1m": 0.7931,
-          "input_usd_per_1m": 0.412032,
-          "output_usd_per_1m": 0.824064,
+          "input_per_1m": 0.3201,
+          "output_per_1m": 0.6402,
+          "blended_3to1_per_1m": 0.4001,
+          "input_usd_per_1m": 0.20787,
+          "output_usd_per_1m": 0.41574,
           "gateway": "openrouter",
-          "provider": "StreamLake",
+          "provider": "Baidu",
           "quantization": "fp8",
-          "discount": 0.7632
+          "discount": 0.877
         },
         "cheapest_quantized": {
-          "input_per_1m": 0.6326,
-          "output_per_1m": 2.3991,
-          "blended_3to1_per_1m": 1.0742,
-          "input_usd_per_1m": 0.41081,
-          "output_usd_per_1m": 1.558,
+          "input_per_1m": 1.3705,
+          "output_per_1m": 2.3204,
+          "blended_3to1_per_1m": 1.608,
+          "input_usd_per_1m": 0.89,
+          "output_usd_per_1m": 1.5069,
           "gateway": "openrouter",
           "provider": "Relace",
           "quantization": "fp4"
@@ -11291,9 +11299,9 @@
             "blended_aud_per_1m": 3.049
           },
           "openrouter": {
-            "input_usd_per_1m": 0.41081,
-            "output_usd_per_1m": 1.558,
-            "blended_aud_per_1m": 1.0742
+            "input_usd_per_1m": 0.89,
+            "output_usd_per_1m": 1.5069,
+            "blended_aud_per_1m": 1.608
           }
         }
       },
@@ -11372,30 +11380,30 @@
           },
           {
             "gateway": "openrouter",
-            "provider": "Relace",
-            "tag": "relace/fp4",
-            "input_usd_per_1m": 0.41081,
-            "output_usd_per_1m": 1.558,
-            "discount": 0,
-            "quantization": "fp4"
+            "provider": "Baidu",
+            "tag": "baidu/fp8",
+            "input_usd_per_1m": 0.20787,
+            "output_usd_per_1m": 0.41574,
+            "discount": 0.877,
+            "quantization": "fp8"
           },
           {
             "gateway": "openrouter",
             "provider": "StreamLake",
             "tag": "streamlake/fp8",
-            "input_usd_per_1m": 0.412032,
-            "output_usd_per_1m": 0.824064,
-            "discount": 0.7632,
+            "input_usd_per_1m": 0.20879999999999999,
+            "output_usd_per_1m": 0.41759999999999997,
+            "discount": 0.88,
             "quantization": "fp8"
           },
           {
             "gateway": "openrouter",
-            "provider": "Baidu",
-            "tag": "baidu/fp8",
-            "input_usd_per_1m": 0.42081,
-            "output_usd_per_1m": 0.84162,
-            "discount": 0.751,
-            "quantization": "fp8"
+            "provider": "Relace",
+            "tag": "relace/fp4",
+            "input_usd_per_1m": 0.8899999999999999,
+            "output_usd_per_1m": 1.5069,
+            "discount": 0,
+            "quantization": "fp4"
           },
           {
             "gateway": "openrouter",
@@ -11525,9 +11533,9 @@
             "blended_aud_per_1m": 1.7324
           },
           "openrouter": {
-            "input_usd_per_1m": 0.04,
-            "output_usd_per_1m": 1.35,
-            "blended_aud_per_1m": 0.5659
+            "input_usd_per_1m": 0.06,
+            "output_usd_per_1m": 1.96,
+            "blended_aud_per_1m": 0.8238
           }
         }
       },
@@ -11639,19 +11647,19 @@
           },
           {
             "gateway": "openrouter",
-            "provider": "Chutes",
-            "tag": "chutes/fp8",
-            "input_usd_per_1m": 0.06,
-            "output_usd_per_1m": 1.25,
+            "provider": "PrimeIntellect",
+            "tag": "primeintellect/flex",
+            "input_usd_per_1m": 0.052000000000000005,
+            "output_usd_per_1m": 1.685,
             "discount": 0,
             "quantization": "fp8"
           },
           {
             "gateway": "openrouter",
-            "provider": "PrimeIntellect",
-            "tag": "primeintellect/flex",
+            "provider": "Chutes",
+            "tag": "chutes/fp8",
             "input_usd_per_1m": 0.06,
-            "output_usd_per_1m": 1.95,
+            "output_usd_per_1m": 1.25,
             "discount": 0,
             "quantization": "fp8"
           },
@@ -11740,8 +11748,8 @@
             "gateway": "openrouter",
             "provider": "PrimeIntellect",
             "tag": "primeintellect/fp8",
-            "input_usd_per_1m": 0.24,
-            "output_usd_per_1m": 2.2,
+            "input_usd_per_1m": 0.234,
+            "output_usd_per_1m": 2.1449999999999996,
             "discount": 0,
             "quantization": "fp8"
           },
@@ -12387,9 +12395,9 @@
             "blended_aud_per_1m": 9.2393
           },
           "openrouter": {
-            "input_usd_per_1m": 0.192,
-            "output_usd_per_1m": 15.9,
-            "blended_aud_per_1m": 6.3428
+            "input_usd_per_1m": 1.5,
+            "output_usd_per_1m": 7.5,
+            "blended_aud_per_1m": 4.6196
           }
         }
       },
@@ -12603,7 +12611,7 @@
             "gateway": "openrouter",
             "provider": "InferenceNet",
             "tag": "inference-net/us",
-            "input_usd_per_1m": 1.0699999999999998,
+            "input_usd_per_1m": 1.18,
             "output_usd_per_1m": 15.75,
             "discount": 0,
             "quantization": "fp4"
@@ -12612,7 +12620,7 @@
             "gateway": "openrouter",
             "provider": "InferenceNet",
             "tag": "inference-net/fp4",
-            "input_usd_per_1m": 1.0699999999999998,
+            "input_usd_per_1m": 1.18,
             "output_usd_per_1m": 15.75,
             "discount": 0,
             "quantization": "fp4"
@@ -12760,6 +12768,15 @@
             "output_usd_per_1m": 15.0,
             "discount": 0,
             "quantization": "fp8"
+          },
+          {
+            "gateway": "openrouter",
+            "provider": "Moonshot AI",
+            "tag": "moonshotai",
+            "input_usd_per_1m": 3.0,
+            "output_usd_per_1m": 15.0,
+            "discount": 0,
+            "quantization": "unknown"
           },
           {
             "gateway": "openrouter",
@@ -13225,15 +13242,6 @@
             "output_usd_per_1m": 5.0,
             "discount": 0,
             "quantization": "nvfp4"
-          },
-          {
-            "gateway": "openrouter",
-            "provider": "Together",
-            "tag": "together/us",
-            "input_usd_per_1m": 1.25,
-            "output_usd_per_1m": 5.0625,
-            "discount": 0,
-            "quantization": "unknown"
           }
         ]
       },
@@ -13671,7 +13679,7 @@
           {
             "gateway": "openrouter",
             "provider": "BaseTen",
-            "tag": "baseten/fp4/us",
+            "tag": "baseten/fp4",
             "input_usd_per_1m": 0.6,
             "output_usd_per_1m": 2.4,
             "discount": 0,
@@ -14384,13 +14392,13 @@
         "free": false,
         "source": "vercel",
         "cheapest_available": {
-          "input_per_1m": 0.077,
-          "output_per_1m": 0.231,
-          "blended_3to1_per_1m": 0.1155,
-          "input_usd_per_1m": 0.05,
-          "output_usd_per_1m": 0.15,
-          "gateway": "vercel",
-          "provider": "runinfra",
+          "input_per_1m": 0.0385,
+          "output_per_1m": 0.154,
+          "blended_3to1_per_1m": 0.0674,
+          "input_usd_per_1m": 0.025,
+          "output_usd_per_1m": 0.1,
+          "gateway": "openrouter",
+          "provider": "Fireworks",
           "quantization": "unknown"
         },
         "cheapest_quantized": {
@@ -14466,6 +14474,15 @@
           },
           {
             "gateway": "openrouter",
+            "provider": "Fireworks",
+            "tag": "fireworks/spot",
+            "input_usd_per_1m": 0.024999999999999998,
+            "output_usd_per_1m": 0.09999999999999999,
+            "discount": 0,
+            "quantization": "unknown"
+          },
+          {
+            "gateway": "openrouter",
             "provider": "ModelRun",
             "tag": "modelrun/fp4",
             "input_usd_per_1m": 0.049999999999999996,
@@ -14481,6 +14498,15 @@
             "output_usd_per_1m": 0.16,
             "discount": 0,
             "quantization": "bf16"
+          },
+          {
+            "gateway": "openrouter",
+            "provider": "Fireworks",
+            "tag": "fireworks",
+            "input_usd_per_1m": 0.049999999999999996,
+            "output_usd_per_1m": 0.19999999999999998,
+            "discount": 0,
+            "quantization": "unknown"
           },
           {
             "gateway": "openrouter",
@@ -14643,14 +14669,14 @@
           "discount": 0.08
         },
         "cheapest_quantized": {
-          "input_per_1m": 0.0493,
-          "output_per_1m": 0.1802,
-          "blended_3to1_per_1m": 0.082,
-          "input_usd_per_1m": 0.032,
-          "output_usd_per_1m": 0.117,
+          "input_per_1m": 0.0506,
+          "output_per_1m": 0.1856,
+          "blended_3to1_per_1m": 0.0844,
+          "input_usd_per_1m": 0.032878,
+          "output_usd_per_1m": 0.120553,
           "gateway": "openrouter",
-          "provider": "Chutes",
-          "quantization": "fp4"
+          "provider": "Darkbloom",
+          "quantization": "int4"
         },
         "by_source": {
           "vercel": {
@@ -14712,15 +14738,6 @@
             "output_usd_per_1m": 0.6,
             "quantization": null,
             "inference_regions": []
-          },
-          {
-            "gateway": "openrouter",
-            "provider": "Chutes",
-            "tag": "chutes/fp4",
-            "input_usd_per_1m": 0.032,
-            "output_usd_per_1m": 0.117,
-            "discount": 0,
-            "quantization": "fp4"
           },
           {
             "gateway": "openrouter",
@@ -15119,6 +15136,15 @@
             "output_usd_per_1m": 0.6,
             "discount": 0,
             "quantization": "fp8"
+          },
+          {
+            "gateway": "openrouter",
+            "provider": "Modal",
+            "tag": "modal",
+            "input_usd_per_1m": 0.33999999999999997,
+            "output_usd_per_1m": 0.09999999999999999,
+            "discount": 0,
+            "quantization": "unknown"
           },
           {
             "gateway": "openrouter",
@@ -17067,9 +17093,9 @@
             "blended_aud_per_1m": 1.2993
           },
           "openrouter": {
-            "input_usd_per_1m": 0.116,
-            "output_usd_per_1m": 0.872,
-            "blended_aud_per_1m": 0.4697
+            "input_usd_per_1m": 0.117,
+            "output_usd_per_1m": 0.878,
+            "blended_aud_per_1m": 0.4731
           }
         }
       },
@@ -17112,8 +17138,8 @@
             "gateway": "openrouter",
             "provider": "PrimeIntellect",
             "tag": "primeintellect/flex",
-            "input_usd_per_1m": 0.06,
-            "output_usd_per_1m": 0.44999999999999996,
+            "input_usd_per_1m": 0.056,
+            "output_usd_per_1m": 0.42300000000000004,
             "discount": 0,
             "quantization": "fp8"
           },
@@ -17166,8 +17192,17 @@
             "gateway": "openrouter",
             "provider": "PrimeIntellect",
             "tag": "primeintellect/fp8",
-            "input_usd_per_1m": 0.116,
-            "output_usd_per_1m": 0.872,
+            "input_usd_per_1m": 0.117,
+            "output_usd_per_1m": 0.878,
+            "discount": 0,
+            "quantization": "fp8"
+          },
+          {
+            "gateway": "openrouter",
+            "provider": "DeepInfra",
+            "tag": "deepinfra/fp8/priority",
+            "input_usd_per_1m": 0.15,
+            "output_usd_per_1m": 1.4249999999999998,
             "discount": 0,
             "quantization": "fp8"
           },
@@ -22344,15 +22379,15 @@
         "free": false,
         "source": "vercel",
         "cheapest_available": {
-          "input_per_1m": 0.0871,
-          "output_per_1m": 0.1742,
-          "blended_3to1_per_1m": 0.1089,
-          "input_usd_per_1m": 0.05656,
-          "output_usd_per_1m": 0.11312,
+          "input_per_1m": 0.0548,
+          "output_per_1m": 0.1095,
+          "blended_3to1_per_1m": 0.0684,
+          "input_usd_per_1m": 0.03556,
+          "output_usd_per_1m": 0.07112,
           "gateway": "openrouter",
           "provider": "StreamLake",
           "quantization": "fp8",
-          "discount": 0.596
+          "discount": 0.746
         },
         "cheapest_quantized": {
           "input_per_1m": 0.1078,
@@ -22441,18 +22476,18 @@
             "gateway": "openrouter",
             "provider": "StreamLake",
             "tag": "streamlake/fp8",
-            "input_usd_per_1m": 0.05656,
-            "output_usd_per_1m": 0.11312,
-            "discount": 0.596,
+            "input_usd_per_1m": 0.03556,
+            "output_usd_per_1m": 0.07112,
+            "discount": 0.746,
             "quantization": "fp8"
           },
           {
             "gateway": "openrouter",
             "provider": "Baidu",
             "tag": "baidu/fp8",
-            "input_usd_per_1m": 0.05726,
-            "output_usd_per_1m": 0.11452,
-            "discount": 0.591,
+            "input_usd_per_1m": 0.03626,
+            "output_usd_per_1m": 0.07252,
+            "discount": 0.741,
             "quantization": "fp8"
           },
           {
@@ -22706,6 +22741,15 @@
           {
             "gateway": "openrouter",
             "provider": "DeepInfra",
+            "tag": "deepinfra/fp8/flex",
+            "input_usd_per_1m": 0.048,
+            "output_usd_per_1m": 0.144,
+            "discount": 0,
+            "quantization": "fp8"
+          },
+          {
+            "gateway": "openrouter",
+            "provider": "DeepInfra",
             "tag": "deepinfra/fp8",
             "input_usd_per_1m": 0.06,
             "output_usd_per_1m": 0.18,
@@ -22849,19 +22893,10 @@
           },
           {
             "gateway": "openrouter",
-            "provider": "SiliconFlow",
-            "tag": "siliconflow/fp8",
-            "input_usd_per_1m": 0.22,
-            "output_usd_per_1m": 0.66,
-            "discount": 0,
-            "quantization": "fp8"
-          },
-          {
-            "gateway": "openrouter",
             "provider": "Alibaba",
             "tag": "alibaba",
-            "input_usd_per_1m": 0.352,
-            "output_usd_per_1m": 1.0559999999999998,
+            "input_usd_per_1m": 0.176,
+            "output_usd_per_1m": 0.5279999999999999,
             "discount": 0,
             "quantization": "unknown"
           },
@@ -22869,10 +22904,19 @@
             "gateway": "openrouter",
             "provider": "Alibaba",
             "tag": "alibaba/us-east-1",
-            "input_usd_per_1m": 0.374,
-            "output_usd_per_1m": 1.122,
+            "input_usd_per_1m": 0.187,
+            "output_usd_per_1m": 0.561,
             "discount": 0,
             "quantization": "unknown"
+          },
+          {
+            "gateway": "openrouter",
+            "provider": "SiliconFlow",
+            "tag": "siliconflow/fp8",
+            "input_usd_per_1m": 0.22,
+            "output_usd_per_1m": 0.66,
+            "discount": 0,
+            "quantization": "fp8"
           }
         ]
       },
@@ -23039,9 +23083,9 @@
             "blended_aud_per_1m": 0.8084
           },
           "openrouter": {
-            "input_usd_per_1m": 0.05,
-            "output_usd_per_1m": 0.48,
-            "blended_aud_per_1m": 0.2425
+            "input_usd_per_1m": 0.15,
+            "output_usd_per_1m": 0.2,
+            "blended_aud_per_1m": 0.2502
           }
         }
       },
@@ -23243,6 +23287,15 @@
           },
           {
             "gateway": "openrouter",
+            "provider": "Alibaba",
+            "tag": "alibaba",
+            "input_usd_per_1m": 0.09,
+            "output_usd_per_1m": 0.36,
+            "discount": 0,
+            "quantization": "unknown"
+          },
+          {
+            "gateway": "openrouter",
             "provider": "Baidu",
             "tag": "baidu/fp8",
             "input_usd_per_1m": 0.1029,
@@ -23337,15 +23390,6 @@
             "tag": "fireworks/spot",
             "input_usd_per_1m": 0.15,
             "output_usd_per_1m": 0.6,
-            "discount": 0,
-            "quantization": "unknown"
-          },
-          {
-            "gateway": "openrouter",
-            "provider": "Alibaba",
-            "tag": "alibaba",
-            "input_usd_per_1m": 0.18,
-            "output_usd_per_1m": 0.72,
             "discount": 0,
             "quantization": "unknown"
           },
@@ -23519,15 +23563,6 @@
             "output_usd_per_1m": 1.5,
             "discount": 0,
             "quantization": "unknown"
-          },
-          {
-            "gateway": "openrouter",
-            "provider": "Relace",
-            "tag": "relace/fast",
-            "input_usd_per_1m": 0.44,
-            "output_usd_per_1m": 1.6500000000000001,
-            "discount": 0,
-            "quantization": "fp4"
           },
           {
             "gateway": "openrouter",
@@ -25011,6 +25046,15 @@
           },
           {
             "gateway": "openrouter",
+            "provider": "Google",
+            "tag": "google-vertex/global/flex",
+            "input_usd_per_1m": 0.125,
+            "output_usd_per_1m": 0.75,
+            "discount": 0,
+            "quantization": "unknown"
+          },
+          {
+            "gateway": "openrouter",
             "provider": "Google AI Studio",
             "tag": "google-ai-studio/flex",
             "input_usd_per_1m": 0.125,
@@ -25562,6 +25606,15 @@
               "eu",
               "us"
             ]
+          },
+          {
+            "gateway": "openrouter",
+            "provider": "Google",
+            "tag": "google-vertex/global/flex",
+            "input_usd_per_1m": 0.75,
+            "output_usd_per_1m": 4.5,
+            "discount": 0,
+            "quantization": "unknown"
           },
           {
             "gateway": "openrouter",
@@ -29052,6 +29105,15 @@
             "output_usd_per_1m": 4.25,
             "quantization": null,
             "inference_regions": []
+          },
+          {
+            "gateway": "openrouter",
+            "provider": "Meta",
+            "tag": "meta",
+            "input_usd_per_1m": 1.25,
+            "output_usd_per_1m": 4.25,
+            "discount": 0,
+            "quantization": "unknown"
           }
         ]
       },
@@ -33840,6 +33902,15 @@
             "output_usd_per_1m": 0.39999999999999997,
             "quantization": null,
             "inference_regions": []
+          },
+          {
+            "gateway": "openrouter",
+            "provider": "Azure",
+            "tag": "azure",
+            "input_usd_per_1m": 0.049999999999999996,
+            "output_usd_per_1m": 0.39999999999999997,
+            "discount": 0,
+            "quantization": "unknown"
           }
         ]
       },
@@ -35098,6 +35169,15 @@
             "tag": "openai/flex",
             "input_usd_per_1m": 1.25,
             "output_usd_per_1m": 7.5,
+            "discount": 0,
+            "quantization": "unknown"
+          },
+          {
+            "gateway": "openrouter",
+            "provider": "Azure",
+            "tag": "azure",
+            "input_usd_per_1m": 2.5,
+            "output_usd_per_1m": 15.0,
             "discount": 0,
             "quantization": "unknown"
           },
@@ -39118,8 +39198,8 @@
             "gateway": "openrouter",
             "provider": "PrimeIntellect",
             "tag": "primeintellect/fp4",
-            "input_usd_per_1m": 0.195,
-            "output_usd_per_1m": 0.293,
+            "input_usd_per_1m": 0.19999999999999998,
+            "output_usd_per_1m": 0.3,
             "discount": 0,
             "quantization": "fp4"
           }
@@ -41301,6 +41381,15 @@
             "output_usd_per_1m": 0.6,
             "discount": 0,
             "quantization": "fp8"
+          },
+          {
+            "gateway": "openrouter",
+            "provider": "SiliconFlow",
+            "tag": "siliconflow/fp8",
+            "input_usd_per_1m": 0.29,
+            "output_usd_per_1m": 1.0,
+            "discount": 0,
+            "quantization": "fp8"
           }
         ]
       },
@@ -41882,8 +41971,8 @@
             "gateway": "openrouter",
             "provider": "PrimeIntellect",
             "tag": "primeintellect/flex",
-            "input_usd_per_1m": 0.042499999999999996,
-            "output_usd_per_1m": 0.0625,
+            "input_usd_per_1m": 0.036,
+            "output_usd_per_1m": 0.053,
             "discount": 0,
             "quantization": "bf16"
           },
@@ -47408,15 +47497,15 @@
         "free": false,
         "source": "vercel",
         "cheapest_available": {
-          "input_per_1m": 0.8429,
-          "output_per_1m": 2.6492,
-          "blended_3to1_per_1m": 1.2945,
-          "input_usd_per_1m": 0.5474,
-          "output_usd_per_1m": 1.7204,
+          "input_per_1m": 0.83,
+          "output_per_1m": 2.6086,
+          "blended_3to1_per_1m": 1.2746,
+          "input_usd_per_1m": 0.539,
+          "output_usd_per_1m": 1.694,
           "gateway": "openrouter",
           "provider": "StreamLake",
           "quantization": "fp8",
-          "discount": 0.609
+          "discount": 0.615
         },
         "cheapest_quantized": {
           "input_per_1m": 0.0106,
@@ -47607,18 +47696,18 @@
             "gateway": "openrouter",
             "provider": "StreamLake",
             "tag": "streamlake/fp8",
-            "input_usd_per_1m": 0.5474,
-            "output_usd_per_1m": 1.7204000000000002,
-            "discount": 0.609,
+            "input_usd_per_1m": 0.539,
+            "output_usd_per_1m": 1.694,
+            "discount": 0.615,
             "quantization": "fp8"
           },
           {
             "gateway": "openrouter",
             "provider": "Baidu",
             "tag": "baidu/fp8",
-            "input_usd_per_1m": 0.5544,
-            "output_usd_per_1m": 1.7424,
-            "discount": 0.604,
+            "input_usd_per_1m": 0.546,
+            "output_usd_per_1m": 1.716,
+            "discount": 0.61,
             "quantization": "fp8"
           },
           {
@@ -47665,6 +47754,15 @@
             "output_usd_per_1m": 2.64,
             "discount": 0.4,
             "quantization": "unknown"
+          },
+          {
+            "gateway": "openrouter",
+            "provider": "DeepInfra",
+            "tag": "deepinfra/fp4/priority",
+            "input_usd_per_1m": 0.84375,
+            "output_usd_per_1m": 2.7,
+            "discount": 0.25,
+            "quantization": "fp4"
           },
           {
             "gateway": "openrouter",
@@ -48241,7 +48339,7 @@
       {
         "id": "deepseek/deepseek-v4.1-flash-1017",
         "vercel_blended_aud_per_1m": 0.8084,
-        "openrouter_blended_aud_per_1m": 0.1482
+        "openrouter_blended_aud_per_1m": 0.4042
       },
       {
         "id": "zai/glm-5.3",
@@ -48251,7 +48349,7 @@
       {
         "id": "minimax/minimax-m3.1-flash",
         "vercel_blended_aud_per_1m": 0.4042,
-        "openrouter_blended_aud_per_1m": 0.8084
+        "openrouter_blended_aud_per_1m": 0.2021
       },
       {
         "id": "zai/glm-5.3-flash",
@@ -48271,12 +48369,17 @@
       {
         "id": "deepseek/deepseek-v4-pro",
         "vercel_blended_aud_per_1m": 3.049,
-        "openrouter_blended_aud_per_1m": 1.0742
+        "openrouter_blended_aud_per_1m": 1.608
       },
       {
         "id": "alibaba/qwen3.8-27b",
         "vercel_blended_aud_per_1m": 1.7324,
-        "openrouter_blended_aud_per_1m": 0.5659
+        "openrouter_blended_aud_per_1m": 0.8238
+      },
+      {
+        "id": "moonshotai/kimi-k3",
+        "vercel_blended_aud_per_1m": 9.2393,
+        "openrouter_blended_aud_per_1m": 4.6196
       },
       {
         "id": "nvidia/nemotron-3-ultra-550b-a55b",
@@ -48306,7 +48409,7 @@
       {
         "id": "alibaba/qwen3.6-35b-a3b",
         "vercel_blended_aud_per_1m": 1.2993,
-        "openrouter_blended_aud_per_1m": 0.4697
+        "openrouter_blended_aud_per_1m": 0.4731
       },
       {
         "id": "alibaba/qwen3.6-plus",
@@ -48346,7 +48449,7 @@
       {
         "id": "deepseek/deepseek-v4.1-flash",
         "vercel_blended_aud_per_1m": 0.8084,
-        "openrouter_blended_aud_per_1m": 0.2425
+        "openrouter_blended_aud_per_1m": 0.2502
       },
       {
         "id": "google/gemini-3.7-flash",
