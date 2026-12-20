@@ -1,0 +1,458 @@
+id,name,creator,on_gateways,open_weights,intelligence_index,intelligence_source,input_aud_per_1m,output_aud_per_1m,blended_aud_per_1m,price_source,cheapest_blended_aud_per_1m,cheapest_gateway,cheapest_provider,cheapest_quantized_blended_aud_per_1m,cheapest_quantized_provider,cheapest_quantized_quantization,cost_per_task_aud,cost_per_task_source,cost_per_task_on_frontier,cost_per_task_dominated_by,value_index_points_per_aud,token_price_on_frontier,token_price_dominated_by,vercel_id,openrouter_id,artificial_analysis_slug,scope
+anthropic/claude-fable-5.2,Claude Fable 5.2,anthropic,True,False,62,artificial_analysis_via_openrouter,12.3724,61.862,24.7448,vercel,24.7448,vercel,anthropic,,,,,,,,2.51,True,,anthropic/claude-fable-5.2,anthropic/claude-fable-5.2,,global
+openai/gpt-6.3-astra,GPT-6.3 Astra,openai,True,False,61,artificial_analysis_via_openrouter,12.3724,61.862,24.7448,vercel,24.7448,vercel,azure,,,,,,,,2.47,False,anthropic/claude-fable-5.2,openai/gpt-6.3-astra,openai/gpt-6.3-astra,,global
+google/gemini-4-neon,Gemini 4 Neon,google,True,False,59,artificial_analysis_via_openrouter,4.6397,23.1983,9.2793,vercel,9.2793,vercel,google,,,,,,,,6.36,True,,google/gemini-4-neon,google/gemini-4-neon,,global
+anthropic/claude-opus-5.5,Claude Opus 5.5,anthropic,True,False,55,artificial_analysis_via_openrouter,6.1862,30.931,12.3724,vercel,12.3724,vercel,anthropic,,,,,,,,4.45,False,google/gemini-helium,anthropic/claude-opus-5.5,anthropic/claude-opus-5.5,,global
+google/gemini-4-carbon,Gemini 4 Carbon,google,True,False,55,artificial_analysis_via_openrouter,6.1862,30.931,12.3724,vercel,12.3724,vercel,google,,,,,,,,4.45,False,google/gemini-helium,google/gemini-4-carbon,google/gemini-4-carbon,,global
+google/gemini-helium,Gemini Helium,google,True,False,55,artificial_analysis_via_openrouter,2.3198,11.5991,4.6397,vercel,4.6397,vercel,google,,,,,,,,11.85,True,,google/gemini-helium,google/gemini-helium,,global
+openai/gpt-6.2-sol,GPT-6.2 Sol,openai,True,False,54,artificial_analysis_via_openrouter,3.0931,15.4655,6.1862,vercel,6.1862,vercel,azure,,,,,,,,8.73,False,google/gemini-helium,openai/gpt-6.2-sol,openai/gpt-6.2-sol,,global
+anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,anthropic,True,False,52,artificial_analysis_via_openrouter,3.0931,15.4655,6.1862,vercel,6.1862,vercel,anthropic,,,,,,,,8.41,False,google/gemini-helium,anthropic/claude-sonnet-5.5,anthropic/claude-sonnet-5.5,,global
+google/gemini-4-hydrogen,Gemini 4 Hydrogen,google,True,False,50,artificial_analysis_via_openrouter,2.3198,11.5991,4.6397,vercel,4.6397,vercel,google,,,,,,,,10.78,False,google/gemini-helium,google/gemini-4-hydrogen,google/gemini-4-hydrogen,,global
+openai/gpt-6.1-terra,GPT-6.1 Terra,openai,True,False,47,artificial_analysis_via_openrouter,1.5466,7.7328,3.0931,vercel,3.0931,vercel,azure,,,,,,,,15.2,True,,openai/gpt-6.1-terra,openai/gpt-6.1-terra,,global
+minimax/minimax-m4,MiniMax M4,minimax,True,False,43,artificial_analysis_via_openrouter,1.2372,4.7943,2.1265,vercel,2.1265,vercel,fireworks,2.1265,Modal,nvfp4,,,,,20.22,True,,minimax/minimax-m4,minimax/minimax-m4,,global
+moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,moonshotai,True,True,43,artificial_analysis_via_openrouter,3.0931,15.4655,6.1862,vercel,2.4374,vercel,boundless,3.3719,Wafer,mxfp4,,,,,6.95,False,minimax/minimax-m4,moonshotai/kimi-k3.1-pro,moonshotai/kimi-k3.1-pro,,global
+meta/muse-wonder,Muse Wonder,meta,True,False,40,artificial_analysis_via_openrouter,6.1862,30.931,12.3724,openrouter,12.3724,openrouter,Google,,,,,,,,3.23,False,minimax/minimax-m4,,meta/muse-wonder,,global
+alibaba/qwen4-max,Qwen 4 Max,alibaba,True,False,39,artificial_analysis_via_openrouter,2.3198,6.9595,3.4797,vercel,3.3058,openrouter,Alibaba,,,,,,,,11.21,False,minimax/minimax-m4,alibaba/qwen4-max,qwen/qwen4-max,,global
+deepseek/deepseek-v4.1-flash-1214,DeepSeek V4.1 Flash 1214,deepseek,True,True,38,artificial_analysis_via_openrouter,0.3866,1.5466,0.6766,vercel,0.0619,openrouter,Relace,0.1257,ModelRun,fp4,,,,,56.16,True,,deepseek/deepseek-v4.1-flash-1214,deepseek/deepseek-v4.1-flash-1214,,global
+meta/muse-ember-1.1,Muse Ember 1.1,meta,True,False,37,artificial_analysis_via_openrouter,0.1083,0.5413,0.2165,vercel,0.2165,vercel,meta,,,,,,,,170.9,True,,meta/muse-ember-1.1,meta/muse-ember-1.1,,global
+mistral/mistral-5-flash,Mistral 5 Flash,mistral,True,True,37,artificial_analysis_via_openrouter,0.3248,0.9279,0.4756,vercel,0.1902,openrouter,Mistral,,,,,,,,77.8,False,meta/muse-ember-1.1,mistral/mistral-5-flash,mistralai/mistral-5-flash,,global
+zai/glm-5.4,GLM 5.4,zai,True,True,37,artificial_analysis_via_openrouter,2.1652,6.8048,3.3251,vercel,2.9384,openrouter,PrimeIntellect,3.3251,Mistral,nvfp4,,,,,11.13,False,meta/muse-ember-1.1,zai/glm-5.4,z-ai/glm-5.4,,global
+stepfun/step-5,Step 5,stepfun,True,True,36,artificial_analysis_via_openrouter,1.5466,4.1757,2.2038,vercel,2.2038,vercel,stepfun,,,,,,,,16.34,False,meta/muse-ember-1.1,stepfun/step-5,stepfun/step-5,,global
+amazon/ergo-1.0,Ergo 1.0,amazon,True,True,35,artificial_analysis_via_openrouter,1.5466,4.6397,2.3198,vercel,1.7747,vercel,boundless,2.0105,Chutes,mxfp4,,,,,15.09,False,meta/muse-ember-1.1,amazon/ergo-1.0,amazon/ergo-1.0,,global
+anthropic/claude-haiku-5.5,Claude Haiku 5.5,anthropic,True,False,34,artificial_analysis_via_openrouter,0.1547,0.7733,0.3093,vercel,0.3093,vercel,anthropic,,,,,,,,109.93,False,meta/muse-ember-1.1,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,,global
+spacexai/grok-4.7,Grok 4.7,xai,True,False,34,artificial_analysis_via_openrouter,3.0931,9.2793,4.6397,vercel,4.6397,vercel,bedrock,,,,,,,,7.33,False,meta/muse-ember-1.1,spacexai/grok-4.7,x-ai/grok-4.7,,global
+mistral/mistral-5-nano,Mistral 5 Nano,mistral,True,True,33,artificial_analysis_via_openrouter,0.1624,0.464,0.2378,vercel,0.0951,openrouter,Mistral,,,,,,,,138.77,False,meta/muse-ember-1.1,mistral/mistral-5-nano,mistralai/mistral-5-nano,,global
+tencent/hy4,Tencent Hy4,tencent,True,True,32,artificial_analysis_via_openrouter,0.6449,1.934,0.9672,vercel,0.9672,vercel,tencent,0.9672,Tencent,fp4,,,,,33.09,False,meta/muse-ember-1.1,tencent/hy4,tencent/hy4,,global
+deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,deepseek,True,True,31,artificial_analysis_via_openrouter,0.464,1.8559,0.8119,vercel,0.1558,openrouter,Tenstorrent,0.1489,Ambient,fp4,,,,,38.18,False,meta/muse-ember-1.1,deepseek/deepseek-v4.1-flash-1017,deepseek/deepseek-v4.1-flash-1017,,global
+baidu/ernie-5.5-flash-preview,ERNIE-5.5-Flash-Preview,baidu,True,True,29,artificial_analysis_via_openrouter,0.433,1.7476,0.7617,openrouter,0.7617,openrouter,Baidu,,,,,,,,,False,meta/muse-ember-1.1,,baidu/ernie-5.5-flash-preview,,global
+inclusionai/ling-3.2-flash,Ling 3.2 Flash,inclusionai,True,True,29,artificial_analysis_via_openrouter,0.464,1.3919,0.6959,openrouter,,,,0.6959,DeepInfra,fp4,,,,,,False,meta/muse-ember-1.1,,inclusionai/ling-3.2-flash,,global
+thinkingmachines/inkling-2-small,Inkling 2 Small,thinkingmachines,True,True,28,artificial_analysis_via_openrouter,0.464,1.5466,0.7346,vercel,0.3673,openrouter,Cloudflare,0.3673,PrimeIntellect,fp4,,,,,,False,meta/muse-ember-1.1,thinkingmachines/inkling-2-small,thinkingmachines/inkling-2-small,,global
+xiaomi/mimo-v2.6-pro,MiMo V2.6 Pro,xiaomi,True,True,27,artificial_analysis_via_openrouter,0.6727,1.3455,0.8409,vercel,0.7516,vercel,deepinfra,,,,,,,,,False,meta/muse-ember-1.1,xiaomi/mimo-v2.6-pro,xiaomi/mimo-v2.6-pro,,global
+zai/glm-5.3-flash,GLM 5.3 Flash,zai,True,True,26,artificial_analysis_via_openrouter,0.232,0.7733,0.3673,vercel,0.158,openrouter,Hyperbolic,0.1199,Wafer,nvfp4,,,,,,False,meta/muse-ember-1.1,zai/glm-5.3-flash,z-ai/glm-5.3-flash,,global
+alibaba/qwen4-35b-a3b,Qwen 4 35B A3B,alibaba,True,True,24,artificial_analysis_via_openrouter,0.0928,0.5568,0.2088,vercel,0.0812,openrouter,Venice,0.0835,Darkbloom,int4,,,,,,True,,alibaba/qwen4-35b-a3b,qwen/qwen4-35b-a3b,,global
+mistral/mistral-large-4,Mistral Large 4,mistral,True,True,24,artificial_analysis_via_openrouter,1.0826,3.2478,1.6239,vercel,1.6239,vercel,mistral,,,,,,,,,False,alibaba/qwen4-35b-a3b,mistral/mistral-large-4,mistralai/mistral-large-4-0,,global
+openai/gpt-6-luna,GPT-6 Luna,openai,True,False,24,artificial_analysis_via_openrouter,0.1547,0.7733,0.3093,vercel,0.3093,vercel,azure,,,,,,,,,False,alibaba/qwen4-35b-a3b,openai/gpt-6-luna,openai/gpt-6-luna,,global
+upstage/solar-mini-4-5,Solar Mini 4.5,upstage,True,False,23,artificial_analysis_via_openrouter,0.1547,0.6186,0.2706,openrouter,0.0812,openrouter,Upstage,,,,,,,,,False,alibaba/qwen4-35b-a3b,,upstage/solar-mini-4-5,,global
+tencent/hy4-flash,Hy4 Flash,tencent,True,True,22,artificial_analysis_via_openrouter,0.1083,0.4346,0.1898,vercel,0.0949,openrouter,Fireworks,,,,,,,,,True,,tencent/hy4-flash,tencent/hy4-flash,,global
+thinkingmachines/inkling-2-mini,Inkling 2 Mini,thinkingmachines,True,True,19,artificial_analysis_via_openrouter,0.116,0.464,0.203,vercel,0.0916,vercel,boundless,0.067,Darkbloom,nvfp4,,,,,,False,tencent/hy4-flash,thinkingmachines/inkling-2-mini,thinkingmachines/inkling-2-mini,,global
+reflection/beam-1.0-501b-a23b,Beam 1.0 501B A23B,reflection,True,True,15,artificial_analysis_via_openrouter,0.1933,0.6186,0.2996,openrouter,0.2996,openrouter,Reflection,0.6766,Nebius,fp4,,,,,,False,tencent/hy4-flash,,reflection/beam-1.0-501b-a23b,,global
+nvidia/nemotron-3.5-super-vl,NVIDIA Nemotron 3.5 Super VL,nvidia,True,True,13,artificial_analysis_via_openrouter,0.3093,0.7733,0.4253,vercel,0.2706,openrouter,Crusoe,0.2049,Darkbloom,nvfp4,,,,,,False,tencent/hy4-flash,nvidia/nemotron-3.5-super-vl,nvidia/nemotron-3.5-super-vl,,global
+cohere/command-a-plus,Command A+,cohere,True,True,6,artificial_analysis_via_openrouter,0.464,2.3198,0.9279,openrouter,0.9279,openrouter,Cohere,,,,,,,,,False,tencent/hy4-flash,,cohere/command-a-plus,,global
+meta/muse-glimmer-30b,Muse Glimmer 30B,meta,True,True,6,artificial_analysis_via_openrouter,0.5413,2.3198,0.9859,vercel,0.8119,openrouter,DeepInfra,,,,,,,,,False,tencent/hy4-flash,meta/muse-glimmer-30b,meta/muse-glimmer-30b,,global
+aion-labs/aion-2.0,Aion-2.0,aion-labs,True,False,,,1.2372,2.4745,1.5466,openrouter,1.5466,openrouter,AionLabs,,,,,,,,,,,,aion-labs/aion-2.0,,global
+aion-labs/aion-3.0,Aion-3.0,aion-labs,True,False,,,4.6397,9.2793,5.7996,openrouter,5.7996,openrouter,AionLabs,,,,,,,,,,,,aion-labs/aion-3.0,,global
+aion-labs/aion-3.0-mini,Aion-3.0-Mini,aion-labs,True,False,,,1.0826,2.1652,1.3532,openrouter,1.3532,openrouter,AionLabs,,,,,,,,,,,,aion-labs/aion-3.0-mini,,global
+aion-labs/aion-3.5,Aion 3.5,aion-labs,True,False,,,4.6397,9.2793,5.7996,openrouter,5.7996,openrouter,AionLabs,,,,,,,,,,,,aion-labs/aion-3.5,,global
+aion-labs/aion-3.5-mini,Aion 3.5 Mini,aion-labs,True,False,,,1.0826,2.1652,1.3532,openrouter,1.3532,openrouter,AionLabs,,,,,,,,,,,,aion-labs/aion-3.5-mini,,global
+aion-labs/aion-rp-llama-3.1-8b,Aion-RP 1.0 (8B),aion-labs,True,True,,,1.2372,2.4745,1.5466,openrouter,1.5466,openrouter,AionLabs,,,,,,,,,,,,aion-labs/aion-rp-llama-3.1-8b,,global
+alibaba/qwen-3-14b,Qwen3-14B,alibaba,True,True,,,0.1856,0.3712,0.232,vercel,0.232,vercel,deepinfra,0.3286,NextBit,int4,,,,,,,,alibaba/qwen-3-14b,qwen/qwen3-14b,,global
+alibaba/qwen-3-30b,Qwen3-30B-A3B,alibaba,True,True,,,0.1856,0.7733,0.3325,vercel,0.3325,vercel,deepinfra,,,,,,,,,,,alibaba/qwen-3-30b,qwen/qwen3-30b-a3b,,global
+alibaba/qwen-3-32b,Qwen 3 32B,alibaba,True,True,,,0.232,0.9279,0.406,vercel,0.2011,vercel,deepinfra,,,,,,,,,,,alibaba/qwen-3-32b,qwen/qwen3-32b,,global
+alibaba/qwen3-coder-30b-a3b,Qwen 3 Coder 30B A3B Instruct,alibaba,True,True,,,0.232,0.9279,0.406,vercel,0.1895,openrouter,SiliconFlow,,,,,,,,,,,alibaba/qwen3-coder-30b-a3b,qwen/qwen3-coder-30b-a3b-instruct,,global
+alibaba/qwen3-coder-next,Qwen3 Coder Next,alibaba,True,True,,,0.7733,1.8559,1.0439,vercel,0.4485,openrouter,Parasail,,,,,,,,,,,alibaba/qwen3-coder-next,qwen/qwen3-coder-next,,global
+alibaba/qwen3-next-80b-a3b-instruct,Qwen3 Next 80B A3B Instruct,alibaba,True,True,,,0.1392,1.7012,0.5297,vercel,0.5297,vercel,deepinfra,,,,,,,,,,,alibaba/qwen3-next-80b-a3b-instruct,qwen/qwen3-next-80b-a3b-instruct,,global
+alibaba/qwen3-vl-instruct,Qwen3 VL 235B A22B Instruct,alibaba,True,,,,0.3093,1.361,0.5722,vercel,0.5722,vercel,deepinfra,,,,,,,,,,,alibaba/qwen3-vl-instruct,,,global
+alibaba/qwen3.5-flash,Qwen 3.5 Flash,alibaba,True,,,,0.1547,0.6186,0.2706,vercel,0.2706,vercel,alibaba,,,,,,,,,,,alibaba/qwen3.5-flash,,,global
+alibaba/qwen3.5-plus,Qwen 3.5 Plus,alibaba,True,False,,,0.6186,3.7117,1.3919,vercel,1.0439,openrouter,Alibaba,,,,,,,,,,,alibaba/qwen3.5-plus,qwen/qwen3.5-plus-20260420,,global
+alibaba/qwen3.6-27b,Qwen 3.6 27B,alibaba,True,True,,,0.9279,5.5676,2.0878,vercel,1.535,openrouter,Chutes,,,,,,,,,,,alibaba/qwen3.6-27b,qwen/qwen3.6-27b,,global
+alibaba/qwen3.6-35b-a3b,Qwen 3.6 35B A3B,alibaba,True,True,,,0.58,3.4797,1.3049,vercel,0.4562,openrouter,Ambient,0.3286,Darkbloom,fp4,,,,,,,,alibaba/qwen3.6-35b-a3b,qwen/qwen3.6-35b-a3b,,global
+alibaba/qwen3.6-plus,Qwen 3.6 Plus,alibaba,True,False,,,0.7733,4.6397,1.7399,vercel,1.1309,openrouter,Alibaba,,,,,,,,,,,alibaba/qwen3.6-plus,qwen/qwen3.6-plus,,global
+alibaba/qwen3.7-flash,Qwen 3.7 Flash,alibaba,True,False,,,0.0464,0.2011,0.0851,vercel,0.0851,vercel,alibaba,,,,,,,,,,,alibaba/qwen3.7-flash,qwen/qwen3.7-flash,,global
+alibaba/qwen3.7-max,Qwen 3.7 Max,alibaba,True,False,,,3.8664,11.5991,5.7996,vercel,3.4217,openrouter,Alibaba,,,,,,,,,,,alibaba/qwen3.7-max,qwen/qwen3.7-max,,global
+alibaba/qwen3.7-plus,Qwen 3.7 Plus,alibaba,True,False,,,0.6186,2.4745,1.0826,vercel,0.8661,openrouter,Alibaba,,,,,,,,,,,alibaba/qwen3.7-plus,qwen/qwen3.7-plus,,global
+alibaba/qwen3.8-2.4t-a95b,Qwen3.8 2.4T A95B,alibaba,True,True,,,3.0931,9.2793,4.6397,vercel,4.6397,vercel,fireworks,,,,,,,,,,,alibaba/qwen3.8-2.4t-a95b,qwen/qwen3.8-2.4t-a95b,,global
+alibaba/qwen3.8-27b,Qwen3.8 27B,alibaba,True,True,,,0.7733,4.6397,1.7399,vercel,0.5684,openrouter,Near AI,0.6206,Darkbloom,fp4,,,,,,,,alibaba/qwen3.8-27b,qwen/qwen3.8-27b,,global
+alibaba/qwen3.8-flash,Qwen 3.8 Flash,alibaba,True,False,,,0.232,0.7269,0.3557,vercel,0.3557,vercel,alibaba,,,,,,,,,,,alibaba/qwen3.8-flash,qwen/qwen3.8-flash,,global
+alibaba/qwen3.8-max,Qwen 3.8 Max,alibaba,True,,,,3.0931,9.2793,4.6397,vercel,4.6397,vercel,alibaba,,,,,,,,,,,alibaba/qwen3.8-max,,,global
+alibaba/qwen3.8-max-0902,Qwen3.8 Max 0902,alibaba,True,False,,,3.0931,9.2793,4.6397,vercel,4.6397,vercel,alibaba,,,,,,,,,,,alibaba/qwen3.8-max-0902,qwen/qwen3.8-max-0902,,global
+alibaba/qwen3.8-max-prime,Qwen 3.8 Max Prime,alibaba,True,False,,,6.1862,18.5586,9.2793,vercel,9.2793,vercel,alibaba,,,,,,,,,,,alibaba/qwen3.8-max-prime,qwen/qwen3.8-max-prime,,global
+alibaba/qwen3.8-omni-flash,Qwen 3.8 Omni Flash,alibaba,True,False,,,0.232,0.7269,0.3557,vercel,0.3557,vercel,alibaba,,,,,,,,,,,alibaba/qwen3.8-omni-flash,qwen/qwen3.8-omni-flash,,global
+amazon/nova-2-lite,Nova 2 Lite,amazon,True,False,,,0.5104,4.253,1.446,vercel,1.446,vercel,bedrock,,,,,,,,,,,amazon/nova-2-lite,amazon/nova-2-lite-v1,,global
+amazon/nova-lite,Nova Lite,amazon,True,False,,,0.0928,0.3712,0.1624,vercel,0.1624,vercel,bedrock,,,,,,,,,,,amazon/nova-lite,amazon/nova-lite-v1,,global
+amazon/nova-micro,Nova Micro,amazon,True,False,,,0.0541,0.2165,0.0947,vercel,0.0947,vercel,bedrock,,,,,,,,,,,amazon/nova-micro,amazon/nova-micro-v1,,global
+amazon/nova-pro,Nova Pro,amazon,True,False,,,1.2372,4.949,2.1652,vercel,2.1652,vercel,bedrock,,,,,,,,,,,amazon/nova-pro,amazon/nova-pro-v1,,global
+anthropic/claude-fable-5,Claude Fable 5,anthropic,True,False,,,15.4655,77.3276,30.931,vercel,30.931,vercel,anthropic,,,,,,,,,,,anthropic/claude-fable-5,anthropic/claude-fable-5,,global
+anthropic/claude-fable-5-batch,Claude Fable 5 (Batch),anthropic,True,,,,7.7328,38.6638,15.4655,vercel,15.4655,vercel,,,,,,,,,,,,anthropic/claude-fable-5-batch,,,global
+anthropic/claude-fable-5.1,Claude Fable 5.1,anthropic,True,False,,,15.4655,77.3276,30.931,vercel,30.931,vercel,anthropic,,,,,,,,,,,anthropic/claude-fable-5.1,anthropic/claude-fable-5.1,,global
+anthropic/claude-fable-5.1-batch,Claude Fable 5.1 (Batch),anthropic,True,,,,7.7328,38.6638,15.4655,vercel,15.4655,vercel,,,,,,,,,,,,anthropic/claude-fable-5.1-batch,,,global
+anthropic/claude-fable-5.2-batch,Claude Fable 5.2 (Batch),anthropic,True,,,,6.1862,30.931,12.3724,vercel,12.3724,vercel,,,,,,,,,,,,anthropic/claude-fable-5.2-batch,,,global
+anthropic/claude-fable-5.2-fast,Claude Fable 5.2 (Fast),anthropic,True,,,,24.7448,123.7241,49.4896,vercel,49.4896,vercel,anthropic,,,,,,,,,,,anthropic/claude-fable-5.2-fast,,,global
+anthropic/claude-haiku-4.5,Claude Haiku 4.5,anthropic,True,False,,,1.5466,7.7328,3.0931,vercel,3.0931,vercel,anthropic,,,,,,,,,,,anthropic/claude-haiku-4.5,anthropic/claude-haiku-4.5,,global
+anthropic/claude-haiku-4.5-batch,Claude Haiku 4.5 (Batch),anthropic,True,,,,0.7733,3.8664,1.5466,vercel,1.5466,vercel,,,,,,,,,,,,anthropic/claude-haiku-4.5-batch,,,global
+anthropic/claude-haiku-5.5-batch,Claude Haiku 5.5 (Batch),anthropic,True,,,,0.0773,0.3866,0.1547,vercel,0.1547,vercel,,,,,,,,,,,,anthropic/claude-haiku-5.5-batch,,,global
+anthropic/claude-mythos-5,Claude Mythos 5,anthropic,True,False,,,15.4655,77.3276,30.931,openrouter,30.931,openrouter,,,,,,,,,,,,,anthropic/claude-mythos-5,,global
+anthropic/claude-mythos-5.1,Claude Mythos 5.1,anthropic,True,False,,,15.4655,77.3276,30.931,openrouter,30.931,openrouter,,,,,,,,,,,,,anthropic/claude-mythos-5.1,,global
+anthropic/claude-mythos-5.2,Claude Mythos 5.2,anthropic,True,False,,,12.3724,61.862,24.7448,openrouter,24.7448,openrouter,,,,,,,,,,,,,anthropic/claude-mythos-5.2,,global
+anthropic/claude-opus-4.1,Claude Opus 4.1,anthropic,True,False,,,23.1983,115.9913,46.3965,openrouter,46.3965,openrouter,Amazon Bedrock,,,,,,,,,,,,anthropic/claude-opus-4.1,,global
+anthropic/claude-opus-4.5,Claude Opus 4.5,anthropic,True,False,,,7.7328,38.6638,15.4655,vercel,15.4655,vercel,anthropic,,,,,,,,,,,anthropic/claude-opus-4.5,anthropic/claude-opus-4.5,,global
+anthropic/claude-opus-4.5-batch,Claude Opus 4.5 (Batch),anthropic,True,,,,3.8664,19.3319,7.7328,vercel,7.7328,vercel,,,,,,,,,,,,anthropic/claude-opus-4.5-batch,,,global
+anthropic/claude-opus-4.6,Claude Opus 4.6,anthropic,True,False,,,7.7328,38.6638,15.4655,vercel,15.4655,vercel,anthropic,,,,,,,,,,,anthropic/claude-opus-4.6,anthropic/claude-opus-4.6,,global
+anthropic/claude-opus-4.6-batch,Claude Opus 4.6 (Batch),anthropic,True,,,,3.8664,19.3319,7.7328,vercel,7.7328,vercel,,,,,,,,,,,,anthropic/claude-opus-4.6-batch,,,global
+anthropic/claude-opus-4.7,Claude Opus 4.7,anthropic,True,False,,,7.7328,38.6638,15.4655,vercel,15.4655,vercel,anthropic,,,,,,,,,,,anthropic/claude-opus-4.7,anthropic/claude-opus-4.7,,global
+anthropic/claude-opus-4.7-batch,Claude Opus 4.7 (Batch),anthropic,True,,,,3.8664,19.3319,7.7328,vercel,7.7328,vercel,,,,,,,,,,,,anthropic/claude-opus-4.7-batch,,,global
+anthropic/claude-opus-4.8,Claude Opus 4.8,anthropic,True,False,,,7.7328,38.6638,15.4655,vercel,15.4655,vercel,anthropic,,,,,,,,,,,anthropic/claude-opus-4.8,anthropic/claude-opus-4.8,,global
+anthropic/claude-opus-4.8-batch,Claude Opus 4.8 (Batch),anthropic,True,,,,3.8664,19.3319,7.7328,vercel,7.7328,vercel,,,,,,,,,,,,anthropic/claude-opus-4.8-batch,,,global
+anthropic/claude-opus-4.8-fast,Claude Opus 4.8 (Fast),anthropic,True,,,,15.4655,77.3276,30.931,vercel,30.931,vercel,anthropic,,,,,,,,,,,anthropic/claude-opus-4.8-fast,,,global
+anthropic/claude-opus-5,Claude Opus 5,anthropic,True,False,,,7.7328,38.6638,15.4655,vercel,15.4655,vercel,anthropic,,,,,,,,,,,anthropic/claude-opus-5,anthropic/claude-opus-5,,global
+anthropic/claude-opus-5-batch,Claude Opus 5 (Batch),anthropic,True,,,,3.8664,19.3319,7.7328,vercel,7.7328,vercel,,,,,,,,,,,,anthropic/claude-opus-5-batch,,,global
+anthropic/claude-opus-5-fast,Claude Opus 5 (Fast),anthropic,True,,,,15.4655,77.3276,30.931,vercel,30.931,vercel,anthropic,,,,,,,,,,,anthropic/claude-opus-5-fast,,,global
+anthropic/claude-opus-5.5-batch,Claude Opus 5.5 (Batch),anthropic,True,,,,3.0931,15.4655,6.1862,vercel,6.1862,vercel,,,,,,,,,,,,anthropic/claude-opus-5.5-batch,,,global
+anthropic/claude-opus-5.5-fast,Claude Opus 5.5 (Fast),anthropic,True,,,,12.3724,61.862,24.7448,vercel,24.7448,vercel,anthropic,,,,,,,,,,,anthropic/claude-opus-5.5-fast,,,global
+anthropic/claude-sonnet-4.5,Claude Sonnet 4.5,anthropic,True,False,,,4.6397,23.1983,9.2793,vercel,9.2793,vercel,bedrock,,,,,,,,,,,anthropic/claude-sonnet-4.5,anthropic/claude-sonnet-4.5,,global
+anthropic/claude-sonnet-4.6,Claude Sonnet 4.6,anthropic,True,False,,,4.6397,23.1983,9.2793,vercel,9.2793,vercel,anthropic,,,,,,,,,,,anthropic/claude-sonnet-4.6,anthropic/claude-sonnet-4.6,,global
+anthropic/claude-sonnet-4.6-batch,Claude Sonnet 4.6 (Batch),anthropic,True,,,,2.3198,11.5991,4.6397,vercel,4.6397,vercel,,,,,,,,,,,,anthropic/claude-sonnet-4.6-batch,,,global
+anthropic/claude-sonnet-5,Claude Sonnet 5,anthropic,True,False,,,3.0931,15.4655,6.1862,vercel,6.1862,vercel,anthropic,,,,,,,,,,,anthropic/claude-sonnet-5,anthropic/claude-sonnet-5,,global
+anthropic/claude-sonnet-5-batch,Claude Sonnet 5 (Batch),anthropic,True,,,,1.5466,7.7328,3.0931,vercel,3.0931,vercel,,,,,,,,,,,,anthropic/claude-sonnet-5-batch,,,global
+anthropic/claude-sonnet-5.5-batch,Claude Sonnet 5.5 (Batch),anthropic,True,,,,1.5466,7.7328,3.0931,vercel,3.0931,vercel,,,,,,,,,,,,anthropic/claude-sonnet-5.5-batch,,,global
+baidu/ernie-light-dt-1.0-intl,ERNIE-Light-DT-1.0,baidu,True,False,,,1.7476,6.0934,2.8341,openrouter,2.8341,openrouter,Baidu,,,,,,,,,,,,baidu/ernie-light-dt-1.0-intl,,global
+bytedance-seed/seed-2.0-lite,Seed-2.0-Lite,bytedance,True,False,,,0.3866,3.0931,1.0633,openrouter,1.0633,openrouter,Seed,,,,,,,,,,,,bytedance-seed/seed-2.0-lite,,global
+bytedance-seed/seed-2.0-mini,Seed-2.0-Mini,bytedance,True,False,,,0.1547,0.6186,0.2706,openrouter,0.2706,openrouter,Seed,,,,,,,,,,,,bytedance-seed/seed-2.0-mini,,global
+bytedance/seed-2.1-turbo,Seed 2.1 Turbo,bytedance,True,False,,,0.7733,3.8664,1.5466,vercel,1.5466,vercel,bytedance,,,,,,,,,,,bytedance/seed-2.1-turbo,bytedance-seed/seed-2-1-turbo,,global
+bytedance/ui-tars-1.5-7b,UI-TARS 7B ,bytedance,True,True,,,0.1547,0.3093,0.1933,openrouter,0.1933,openrouter,Parasail,,,,,,,,,,,,bytedance/ui-tars-1.5-7b,,global
+callstack/apex,Apex,callstack,True,,,,0.7733,4.6397,1.7399,vercel,1.7399,vercel,callstack,,,,,,,,,,,callstack/apex,,,global
+cognitivecomputations/dolphin-mistral-24b-venice-edition,Uncensored,cognitivecomputations,True,True,,,0.3093,1.3919,0.58,openrouter,0.58,openrouter,Venice,,,,,,,,,,,,cognitivecomputations/dolphin-mistral-24b-venice-edition,,global
+cohere/command-a,Command A,cohere,True,True,,,3.8664,15.4655,6.7662,vercel,6.7662,vercel,cohere,,,,,,,,,,,cohere/command-a,cohere/command-a,,global
+cohere/command-r-08-2024,Command R (08-2024),cohere,True,True,,,0.232,0.9279,0.406,openrouter,0.406,openrouter,,,,,,,,,,,,,cohere/command-r-08-2024,,global
+cohere/command-r-plus-08-2024,Command R+ (08-2024),cohere,True,True,,,3.8664,15.4655,6.7662,openrouter,6.7662,openrouter,Cohere,,,,,,,,,,,,cohere/command-r-plus-08-2024,,global
+cohere/command-r7b-12-2024,Command R7B (12-2024),cohere,True,True,,,0.058,0.232,0.1015,openrouter,0.1015,openrouter,Cohere,,,,,,,,,,,,cohere/command-r7b-12-2024,,global
+deepseek/deepseek-chat,DeepSeek V3,deepseek,True,True,,,0.4423,1.7677,0.7737,openrouter,0.6963,openrouter,StreamLake,0.7153,DeepInfra,fp4,,,,,,,,,deepseek/deepseek-chat,,global
+deepseek/deepseek-chat-v3-0324,DeepSeek V3 0324,deepseek,True,True,,,0.3866,1.5466,0.6766,openrouter,0.6766,openrouter,SiliconFlow,1.4571,Featherless,fp4,,,,,,,,,deepseek/deepseek-chat-v3-0324,,global
+deepseek/deepseek-r1,DeepSeek-R1,deepseek,True,True,,,2.0878,8.3514,3.6537,vercel,1.4228,openrouter,SiliconFlow,1.4112,DeepInfra,fp4,,,,,,,,deepseek/deepseek-r1,deepseek/deepseek-r1-0528,,global
+deepseek/deepseek-v3.1,DeepSeek V3.1,deepseek,True,True,,,0.3866,1.4692,0.6573,vercel,,,,0.6573,deepinfra,fp4,,,,,,,,deepseek/deepseek-v3.1,deepseek/deepseek-chat-v3.1,,global
+deepseek/deepseek-v3.1-terminus,DeepSeek V3.1 Terminus,deepseek,True,True,,,0.4176,1.5466,0.6998,openrouter,0.6998,openrouter,,,,,,,,,,,,,deepseek/deepseek-v3.1-terminus,,global
+deepseek/deepseek-v3.2,DeepSeek V3.2,deepseek,True,True,,,0.9589,2.8611,1.4344,vercel,0.4872,openrouter,Baidu,0.4485,deepinfra,fp4,,,,,,,,deepseek/deepseek-v3.2,deepseek/deepseek-v3.2,,global
+deepseek/deepseek-v3.2-exp,DeepSeek V3.2 Exp,deepseek,True,True,,,0.4176,0.6341,0.4717,openrouter,0.4717,openrouter,SiliconFlow,,,,,,,,,,,,deepseek/deepseek-v3.2-exp,,global
+deepseek/deepseek-v3.2-thinking,DeepSeek V3.2 Thinking,deepseek,True,,,,0.9589,2.8611,1.4344,vercel,1.4344,vercel,bedrock,0.4485,deepinfra,fp4,,,,,,,,deepseek/deepseek-v3.2-thinking,,,global
+deepseek/deepseek-v4-flash,DeepSeek V4 Flash,deepseek,True,True,,,0.2011,0.4021,0.2513,vercel,0.1353,openrouter,Cohere,,,,,,,,,,,deepseek/deepseek-v4-flash,deepseek/deepseek-v4-flash,,global
+deepseek/deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,deepseek,True,True,,,0.2011,0.4021,0.2513,vercel,0.1392,vercel,deepinfra,0.1575,Wafer,nvfp4,,,,,,,,deepseek/deepseek-v4-flash-0731,deepseek/deepseek-v4-flash-0731,,global
+deepseek/deepseek-v4-flash-vision-exp,DeepSeek V4 Flash Vision Exp,deepseek,True,True,,,0.3334,1.0003,0.5002,vercel,0.5002,vercel,deepinfra,,,,,,,,,,,deepseek/deepseek-v4-flash-vision-exp,deepseek/deepseek-v4-flash-vision-exp,,global
+deepseek/deepseek-v4-pro,DeepSeek V4 Pro,deepseek,True,True,,,2.0414,6.1243,3.0622,vercel,1.5311,vercel,alibaba,1.6053,Relace,fp4,,,,,,,,deepseek/deepseek-v4-pro,deepseek/deepseek-v4-pro,,global
+deepseek/deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,deepseek,True,True,,,2.0414,6.1243,3.0622,vercel,1.5311,vercel,alibaba,1.4112,Relace,fp4,,,,,,,,deepseek/deepseek-v4-pro-0813,deepseek/deepseek-v4-pro-0813,,global
+deepseek/deepseek-v4.1-flash,DeepSeek V4.1 Flash,deepseek,True,True,,,0.464,1.8559,0.8119,vercel,0.1508,openrouter,Relace,0.2436,Wafer,mxfp4,,,,,,,,deepseek/deepseek-v4.1-flash,deepseek/deepseek-v4.1-flash,,global
+deepseek/deepseek-v4.1-flash-1017-fast,DeepSeek V4.1 Flash 1017 Fast,deepseek,True,,,,0.9279,3.7117,1.6239,vercel,1.6239,vercel,baseten,,,,,,,,,,,deepseek/deepseek-v4.1-flash-1017-fast,,,global
+deepseek/deepseek-v4.1-flash-1017-ultrafast,DeepSeek V4.1 Flash 1017 Ultrafast,deepseek,True,,,,1.8559,7.4234,3.2478,vercel,3.2478,vercel,fireworks,,,,,,,,,,,deepseek/deepseek-v4.1-flash-1017-ultrafast,,,global
+deepseek/deepseek-v4.1-flash-1214-fast,DeepSeek V4.1 Flash 1214 Fast,deepseek,True,,,,0.7733,3.0931,1.3532,vercel,1.3532,vercel,baseten,,,,,,,,,,,deepseek/deepseek-v4.1-flash-1214-fast,,,global
+deepseek/deepseek-v4.1-flash-fast,DeepSeek V4.1 Flash Fast,deepseek,True,,,,0.9279,3.7117,1.6239,vercel,1.6239,vercel,baseten,,,,,,,,,,,deepseek/deepseek-v4.1-flash-fast,,,global
+elorian/glimpse,Glimpse,elorian,True,False,,,0.9279,4.6397,1.8559,vercel,1.8559,vercel,elorian,,,,,,,,,,,elorian/glimpse,elorian/glimpse,,global
+fireworks/ember-1,Ember-1,fireworks,True,False,,,4.6397,23.1983,9.2793,vercel,9.2793,vercel,fireworks,,,,,,,,,,,fireworks/ember-1,fireworks/ember-1,,global
+google/gemini-2.5-flash,Gemini 2.5 Flash,google,True,,,,0.464,3.8664,1.3146,vercel,1.3146,vercel,vertex,,,,,,,,,,,google/gemini-2.5-flash,,,global
+google/gemini-2.5-flash-image,Nano Banana (Gemini 2.5 Flash Image),google,True,False,,,0.464,3.8664,1.3146,vercel,1.3146,vercel,google,,,,,,,,,,,google/gemini-2.5-flash-image,google/gemini-2.5-flash-image,,global
+google/gemini-2.5-flash-lite,Gemini 2.5 Flash Lite,google,True,False,,,0.1547,0.6186,0.2706,vercel,0.2706,vercel,google,,,,,,,,,,,google/gemini-2.5-flash-lite,google/gemini-2.5-flash-lite,,global
+google/gemini-2.5-flash-lite-batch,Gemini 2.5 Flash Lite (Batch),google,True,,,,0.0773,0.3093,0.1353,vercel,0.1353,vercel,,,,,,,,,,,,google/gemini-2.5-flash-lite-batch,,,global
+google/gemini-2.5-pro,Gemini 2.5 Pro,google,True,False,,,1.9332,15.4655,5.3163,vercel,5.3163,vercel,vertex,,,,,,,,,,,google/gemini-2.5-pro,google/gemini-2.5-pro-preview,,global
+google/gemini-3-flash,Gemini 3 Flash,google,True,False,,,0.7733,4.6397,1.7399,vercel,1.7399,vercel,google,,,,,,,,,,,google/gemini-3-flash,google/gemini-3-flash-preview,,global
+google/gemini-3-flash-batch,Gemini 3 Flash (Batch),google,True,,,,0.3866,2.3198,0.8699,vercel,0.8699,vercel,,,,,,,,,,,,google/gemini-3-flash-batch,,,global
+google/gemini-3-pro-image,Nano Banana Pro (Gemini 3 Pro Image),google,True,False,,,3.0931,18.5586,6.9595,vercel,6.9595,vercel,google,,,,,,,,,,,google/gemini-3-pro-image,google/gemini-3-pro-image,,global
+google/gemini-3-pro-image-preview,Nano Banana Pro (Gemini 3 Pro Image Preview),google,True,False,,,3.0931,18.5586,6.9595,openrouter,,,,,,,,,,,,,,,google/gemini-3-pro-image-preview,,global
+google/gemini-3.1-flash-image,Gemini 3.1 Flash Image (Nano Banana 2),google,True,False,,,0.7733,4.6397,1.7399,vercel,1.7399,vercel,google,,,,,,,,,,,google/gemini-3.1-flash-image,google/gemini-3.1-flash-image,,global
+google/gemini-3.1-flash-image-preview,Nano Banana 2 (Gemini 3.1 Flash Image Preview),google,True,False,,,0.7733,4.6397,1.7399,openrouter,1.7399,openrouter,Google AI Studio,,,,,,,,,,,,google/gemini-3.1-flash-image-preview,,global
+google/gemini-3.1-flash-lite,Gemini 3.1 Flash Lite,google,True,False,,,0.3866,2.3198,0.8699,vercel,0.8699,vercel,google,,,,,,,,,,,google/gemini-3.1-flash-lite,google/gemini-3.1-flash-lite,,global
+google/gemini-3.1-flash-lite-batch,Gemini 3.1 Flash Lite (Batch),google,True,,,,0.1933,1.1599,0.435,vercel,0.435,vercel,,,,,,,,,,,,google/gemini-3.1-flash-lite-batch,,,global
+google/gemini-3.1-flash-lite-image,Gemini 3.1 Flash Lite Image (Nano Banana 2 Lite),google,True,False,,,0.3866,2.3198,0.8699,vercel,0.8699,vercel,google,,,,,,,,,,,google/gemini-3.1-flash-lite-image,google/gemini-3.1-flash-lite-image,,global
+google/gemini-3.1-flash-lite-preview,Gemini 3.1 Flash Lite Preview,google,True,False,,,0.3866,2.3198,0.8699,openrouter,0.8699,openrouter,Google AI Studio,,,,,,,,,,,,google/gemini-3.1-flash-lite-preview,,global
+google/gemini-3.1-pro-preview,Gemini 3.1 Pro Preview,google,True,False,,,3.0931,18.5586,6.9595,vercel,6.9595,vercel,google,,,,,,,,,,,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,,global
+google/gemini-3.1-pro-preview-batch,Gemini 3.1 Pro Preview (Batch),google,True,,,,1.5466,9.2793,3.4797,vercel,3.4797,vercel,,,,,,,,,,,,google/gemini-3.1-pro-preview-batch,,,global
+google/gemini-3.1-pro-preview-customtools,Gemini 3.1 Pro Preview Custom Tools,google,True,False,,,3.0931,18.5586,6.9595,openrouter,6.9595,openrouter,Google AI Studio,,,,,,,,,,,,google/gemini-3.1-pro-preview-customtools,,global
+google/gemini-3.5-flash,Gemini 3.5 Flash,google,True,False,,,2.3198,13.919,5.2196,vercel,5.2196,vercel,vertex,,,,,,,,,,,google/gemini-3.5-flash,google/gemini-3.5-flash,,global
+google/gemini-3.5-flash-lite,Gemini 3.5 Flash Lite,google,True,False,,,0.464,3.8664,1.3146,vercel,1.3146,vercel,google,,,,,,,,,,,google/gemini-3.5-flash-lite,google/gemini-3.5-flash-lite,,global
+google/gemini-3.5-flash-lite-batch,Gemini 3.5 Flash Lite (Batch),google,True,,,,0.232,1.9332,0.6573,vercel,0.6573,vercel,,,,,,,,,,,,google/gemini-3.5-flash-lite-batch,,,global
+google/gemini-3.6-flash,Gemini 3.6 Flash,google,True,False,,,1.1599,5.7996,2.3198,vercel,2.3198,vercel,google,,,,,,,,,,,google/gemini-3.6-flash,google/gemini-3.6-flash,,global
+google/gemini-3.6-flash-batch,Gemini 3.6 Flash (Batch),google,True,,,,0.58,2.8998,1.1599,vercel,1.1599,vercel,,,,,,,,,,,,google/gemini-3.6-flash-batch,,,global
+google/gemini-3.7-flash,Gemini 3.7 Flash,google,True,False,,,1.1599,5.7996,2.3198,vercel,2.3198,vercel,vertex,,,,,,,,,,,google/gemini-3.7-flash,google/gemini-3.7-flash,,global
+google/gemini-3.8-flash,Gemini 3.8 Flash,google,True,False,,,1.1599,5.7996,2.3198,vercel,2.3198,vercel,google,,,,,,,,,,,google/gemini-3.8-flash,google/gemini-3.8-flash,,global
+google/gemini-4-argon,Gemini 4 Argon,google,True,False,,,6.1862,30.931,12.3724,vercel,12.3724,vercel,google,,,,,,,,,,,google/gemini-4-argon,google/gemini-4-argon,,global
+google/gemini-4-neon-fast,Gemini 4 Neon (Fast),google,True,,,,8.3514,41.7569,16.7028,vercel,16.7028,vercel,google,,,,,,,,,,,google/gemini-4-neon-fast,,,global
+google/gemini-nano-banana-2.1,Gemini Nano Banana 2.1,google,True,False,,,2.3198,11.5991,4.6397,vercel,4.6397,vercel,google,,,,,,,,,,,google/gemini-nano-banana-2.1,google/gemini-nano-banana-2.1,,global
+google/gemini-nano-banana-3,Gemini Nano Banana 3,google,True,False,,,2.3198,11.5991,4.6397,vercel,4.6397,vercel,google,,,,,,,,,,,google/gemini-nano-banana-3,google/gemini-nano-banana-3,,global
+google/gemini-omni-1.1-flash,Gemini Omni 1.1 Flash,google,True,False,,,2.3198,13.919,5.2196,openrouter,5.2196,openrouter,Google AI Studio,,,,,,,,,,,,google/gemini-omni-1.1-flash,,global
+google/gemini-omni-1.2-flash,Gemini Omni 1.2 Flash,google,True,False,,,2.3198,13.919,5.2196,vercel,5.2196,vercel,google,,,,,,,,,,,google/gemini-omni-1.2-flash,google/gemini-omni-1.2-flash,,global
+google/gemini-omni-flash-preview,Gemini Omni Flash Preview,google,True,,,,2.3198,13.919,5.2196,vercel,5.2196,vercel,vertex,,,,,,,,,,,google/gemini-omni-flash-preview,,,global
+google/gemma-2-27b-it,Gemma 2 27B,google,True,True,,,1.0053,1.0053,1.0053,openrouter,,,,1.0053,NextBit,int4,,,,,,,,,google/gemma-2-27b-it,,global
+google/gemma-3-12b-it,Gemma 3 12B,google,True,True,,,0.0773,0.232,0.116,openrouter,0.116,openrouter,DeepInfra,0.58,NextBit,int4,,,,,,,,,google/gemma-3-12b-it,,global
+google/gemma-3-27b-it,Gemma 3 27B,google,True,True,,,0.1237,0.6959,0.2668,openrouter,0.1547,openrouter,DeepInfra,,,,,,,,,,,,google/gemma-3-27b-it,,global
+google/gemma-3-4b-it,Gemma 3 4B,google,True,True,,,0.0773,0.1547,0.0967,openrouter,0.0657,openrouter,Parasail,,,,,,,,,,,,google/gemma-3-4b-it,,global
+google/gemma-4-26b-a4b-it,Gemma 4 26B A4B IT,google,True,True,,,0.232,0.9279,0.406,vercel,0.1701,openrouter,Io Net,0.0847,Darkbloom,int4,,,,,,,,google/gemma-4-26b-a4b-it,google/gemma-4-26b-a4b-it,,global
+google/gemma-4-31b-it,Gemma 4 31B IT,google,True,True,,,0.2165,0.6186,0.317,vercel,0.2474,openrouter,KT,0.2474,CoreWeave,fp4,,,,,,,,google/gemma-4-31b-it,google/gemma-4-31b-it,,global
+google/lyria-3-clip-preview,Lyria 3 Clip Preview,google,True,False,,,0.0,0.0,0.0,openrouter,,,,,,,,,,,,,,,google/lyria-3-clip-preview,,global
+google/lyria-3-pro-preview,Lyria 3 Pro Preview,google,True,False,,,0.0,0.0,0.0,openrouter,,,,,,,,,,,,,,,google/lyria-3-pro-preview,,global
+google/lyria-4,Lyria 4,google,True,False,,,0.0,0.0,0.0,openrouter,,,,,,,,,,,,,,,google/lyria-4,,global
+gryphe/mythomax-l2-13b,MythoMax 13B,gryphe,True,True,,,0.1237,0.1701,0.1353,openrouter,0.1353,openrouter,Parasail,,,,,,,,,,,,gryphe/mythomax-l2-13b,,global
+humansand/ampersand-v0.1,Ampersand v0.1,humansand,True,,,,1.5466,8.0421,3.1704,vercel,3.1704,vercel,humansand,,,,,,,,,,,humansand/ampersand-v0.1,,,global
+ibm-granite/granite-4.2-8b,Granite 4.2 8B,ibm-granite,True,True,,,0.0928,0.232,0.1276,openrouter,0.1276,openrouter,CoreWeave,,,,,,,,,,,,ibm-granite/granite-4.2-8b,,global
+inception/mercury-3,Mercury 3,inception,True,,,,0.1547,0.5413,0.2513,vercel,0.2513,vercel,inception,,,,,,,,,,,inception/mercury-3,,,global
+inclusionai/ling-3.0-flash,Ling 3.0 Flash,inclusionai,True,True,,,0.0325,0.0974,0.0487,vercel,0.0487,vercel,novita,,,,,,,,,,,inclusionai/ling-3.0-flash,inclusionai/ling-3.0-flash,,global
+inclusionai/ling-3.0-flash-fin,Ling 3.0 Flash Fin,inclusionai,True,,,,0.116,0.3402,0.1721,vercel,0.1721,vercel,novita,,,,,,,,,,,inclusionai/ling-3.0-flash-fin,,,global
+inclusionai/ling-3.0-flash-sante,Ling 3.0 Flash Sante,inclusionai,True,,,,0.116,0.3402,0.1721,vercel,0.1721,vercel,novita,,,,,,,,,,,inclusionai/ling-3.0-flash-sante,,,global
+inclusionai/ling-3.0-flash-vl,Ling 3.0 Flash VL,inclusionai,True,,,,0.116,0.3402,0.1721,vercel,0.1721,vercel,novita,,,,,,,,,,,inclusionai/ling-3.0-flash-vl,,,global
+inclusionai/ling-3.1-flash,Ling 3.1 Flash,inclusionai,True,True,,,0.464,1.3919,0.6959,vercel,0.174,openrouter,Ant Digital,,,,,,,,,,,inclusionai/ling-3.1-flash,inclusionai/ling-3.1-flash,,global
+inclusionai/ling-3.1-flash-1019,Ling 3.1 Flash 1019,inclusionai,True,,,,0.464,1.3919,0.6959,vercel,0.6959,vercel,novita,,,,,,,,,,,inclusionai/ling-3.1-flash-1019,,,global
+inclusionai/ling-3.2-air,Ling 3.2 Air,inclusionai,True,True,,,0.7733,1.5466,0.9666,openrouter,0.9666,openrouter,Featherless,,,,,,,,,,,,inclusionai/ling-3.2-air,,global
+inclusionai/lingsante-3.1-air-vl,LingSante 3.1 Air VL,inclusionai,True,True,,,0.1856,0.5568,0.2784,openrouter,,,,0.2784,DeepInfra,fp4,,,,,,,,,inclusionai/lingsante-3.1-air-vl,,global
+inference-net/schematron-v2-small,Schematron V2 Small,inference-net,True,True,,,0.0773,0.3557,0.1469,vercel,0.1469,vercel,inference-net,,,,,,,,,,,inference-net/schematron-v2-small,inference-net/schematron-v2-small,,global
+inference-net/schematron-v2-turbo,Schematron V2 Turbo,inference-net,True,True,,,0.0464,0.232,0.0928,vercel,0.0928,vercel,inference-net,,,,,,,,,,,inference-net/schematron-v2-turbo,inference-net/schematron-v2-turbo,,global
+interfaze/interfaze-beta,Interfaze Beta,interfaze,True,,,,2.3198,5.4129,3.0931,vercel,3.0931,vercel,interfaze,,,,,,,,,,,interfaze/interfaze-beta,,,global
+juice/juice-1,Juice 1,juice,True,False,,,6.1862,34.0241,13.1457,vercel,10.5165,openrouter,Juice,,,,,,,,,,,juice/juice-1,juice/juice-1,,global
+kt/midm-k-3.0-pro,Mi:dm K 3.0 Pro,kt,True,False,,,0.3093,1.2372,0.5413,openrouter,0.5413,openrouter,KT,,,,,,,,,,,,kt/midm-k-3.0-pro,,global
+liquid/lfm-3-1.7b,LFM3-1.7B,liquid,True,True,,,0.1237,0.3093,0.1701,openrouter,0.1701,openrouter,Liquid,,,,,,,,,,,,liquid/lfm-3-1.7b,,global
+liquid/lfm2.5-24b-a2b,LFM2.5-24B-A2B,liquid,True,True,,,0.0773,1.0826,0.3286,vercel,0.3286,vercel,liquid,,,,,,,,,,,liquid/lfm2.5-24b-a2b,liquid/lfm-2.5-24b-a2b,,global
+meituan/longcat-2.5,LongCat 2.5,meituan,True,,,,0.464,1.8559,0.8119,vercel,0.8119,vercel,meituan,,,,,,,,,,,meituan/longcat-2.5,,,global
+meta-llama/llama-3.2-3b-instruct,Llama 3.2 3B Instruct,meta,True,True,,,0.0773,0.5104,0.1856,openrouter,0.1856,openrouter,Parasail,,,,,,,,,,,,meta-llama/llama-3.2-3b-instruct,,global
+meta/llama-3.1-70b,Llama 3.1 70B Instruct,meta,True,True,,,1.1135,1.1135,1.1135,vercel,1.1135,vercel,bedrock,,,,,,,,,,,meta/llama-3.1-70b,meta-llama/llama-3.1-70b-instruct,,global
+meta/llama-3.1-8b,Llama 3.1 8B Instruct,meta,True,True,,,0.3402,0.3402,0.3402,vercel,0.0387,openrouter,DeepInfra,,,,,,,,,,,meta/llama-3.1-8b,meta-llama/llama-3.1-8b-instruct,,global
+meta/llama-3.3-70b,Llama 3.3 70B Instruct,meta,True,True,,,1.1135,1.1135,1.1135,vercel,0.2397,openrouter,DeepInfra,,,,,,,,,,,meta/llama-3.3-70b,meta-llama/llama-3.3-70b-instruct,,global
+meta/llama-4-maverick,Llama 4 Maverick 17B Instruct,meta,True,True,,,0.3712,1.5002,0.6534,vercel,0.6534,vercel,bedrock,,,,,,,,,,,meta/llama-4-maverick,meta-llama/llama-4-maverick,,global
+meta/llama-4-scout,Llama 4 Scout 17B Instruct,meta,True,True,,,0.2629,1.0207,0.4524,vercel,0.232,vercel,deepinfra,,,,,,,,,,,meta/llama-4-scout,meta-llama/llama-4-scout,,global
+meta/llama-guard-4-12b,Llama Guard 4 12B,meta,True,True,,,0.2784,0.2784,0.2784,vercel,0.2784,vercel,deepinfra,,,,,,,,,,,meta/llama-guard-4-12b,meta-llama/llama-guard-4-12b,,global
+meta/muse-ember,Muse Ember,meta,True,False,,,0.1547,0.7733,0.3093,vercel,0.3093,vercel,meta,,,,,,,,,,,meta/muse-ember,meta/muse-ember,,global
+meta/muse-glimmer-1.5,Muse Glimmer 1.5,meta,True,True,,,0.464,1.8559,0.8119,vercel,0.8119,vercel,deepinfra,0.8119,DeepInfra,fp4,,,,,,,,meta/muse-glimmer-1.5,meta/muse-glimmer-1.5,,global
+meta/muse-spark-1.1,Muse Spark 1.1,meta,True,False,,,1.9332,6.5728,3.0931,vercel,3.0931,vercel,meta,,,,,,,,,,,meta/muse-spark-1.1,meta/muse-spark-1.1,,global
+meta/muse-spark-1.2,Muse Spark 1.2,meta,True,False,,,1.9332,6.5728,3.0931,vercel,3.0931,vercel,meta,,,,,,,,,,,meta/muse-spark-1.2,meta/muse-spark-1.2,,global
+meta/muse-spark-1.3,Muse Spark 1.3,meta,True,False,,,1.9332,6.5728,3.0931,vercel,3.0931,vercel,meta,,,,,,,,,,,meta/muse-spark-1.3,meta/muse-spark-1.3,,global
+meta/muse-spark-open,Muse Spark Open,meta,True,True,,,1.9332,6.5728,3.0931,vercel,3.0931,vercel,baseten,3.0931,Nebius,fp4,,,,,,,,meta/muse-spark-open,meta/muse-spark-open,,global
+meta/muse-wonder-1.0,Muse Wonder,meta,True,,,,6.1862,30.931,12.3724,vercel,12.3724,vercel,meta,,,,,,,,,,,meta/muse-wonder-1.0,,,global
+microsoft/phi-4,Phi 4,microsoft,True,True,,,0.1083,0.2165,0.1353,openrouter,0.1353,openrouter,DeepInfra,,,,,,,,,,,,microsoft/phi-4,,global
+minimax/minimax-m2.1,MiniMax M2.1,minimax,True,,,,0.464,1.8559,0.8119,vercel,0.8119,vercel,bedrock,,,,,,,,,,,minimax/minimax-m2.1,,,global
+minimax/minimax-m2.5,MiniMax M2.5,minimax,True,True,,,0.464,1.8559,0.8119,vercel,0.8119,vercel,bedrock,,,,,,,,,,,minimax/minimax-m2.5,minimax/minimax-m2.5,,global
+minimax/minimax-m2.7,MiniMax M2.7,minimax,True,True,,,0.9279,2.7838,1.3919,openrouter,1.3919,openrouter,Groq,,,,,,,,,,,,minimax/minimax-m2.7,,global
+minimax/minimax-m3,MiniMax M3,minimax,True,True,,,0.464,1.8559,0.8119,vercel,0.7501,openrouter,DeepInfra,0.638,CoreWeave,fp4,,,,,,,,minimax/minimax-m3,minimax/minimax-m3,,global
+minimax/minimax-m3.1-flash,MiniMax-M3.1-Flash,minimax,True,True,,,0.232,0.9279,0.406,vercel,0.2639,openrouter,Venice,0.2784,ModelRun,fp4,,,,,,,,minimax/minimax-m3.1-flash,minimax/minimax-m3.1-flash,,global
+mistral/codestral,Mistral Codestral,mistral,True,False,,,0.464,1.3919,0.6959,vercel,0.6959,vercel,mistral,,,,,,,,,,,mistral/codestral,mistralai/codestral-2508,,global
+mistral/ministral-14b,Ministral 14B,mistral,True,True,,,0.3093,0.3093,0.3093,vercel,0.3093,vercel,mistral,,,,,,,,,,,mistral/ministral-14b,mistralai/ministral-14b-2512,,global
+mistral/ministral-3b,Ministral 3B,mistral,True,True,,,0.1547,0.1547,0.1547,vercel,0.1547,vercel,mistral,,,,,,,,,,,mistral/ministral-3b,mistralai/ministral-3b-2512,,global
+mistral/ministral-8b,Ministral 8B,mistral,True,True,,,0.232,0.232,0.232,vercel,0.232,vercel,mistral,,,,,,,,,,,mistral/ministral-8b,mistralai/ministral-8b-2512,,global
+mistral/mistral-large-3,Mistral Large 3,mistral,True,True,,,0.7733,2.3198,1.1599,vercel,1.1599,vercel,mistral,,,,,,,,,,,mistral/mistral-large-3,mistralai/mistral-large-2512,,global
+mistral/mistral-medium-3.5,Mistral Medium Latest,mistral,True,True,,,2.3198,11.5991,4.6397,vercel,4.6397,vercel,mistral,,,,,,,,,,,mistral/mistral-medium-3.5,mistralai/mistral-medium-3-5,,global
+mistral/mistral-nemo,Mistral Nemo 12B,mistral,True,True,,,0.0448,0.0464,0.0452,vercel,0.0441,openrouter,Io Net,0.0464,NextBit,int4,,,,,,,,mistral/mistral-nemo,mistralai/mistral-nemo,,global
+mistral/mistral-small,Mistral Small,mistral,True,True,,,0.232,0.9279,0.406,vercel,0.406,vercel,mistral,,,,,,,,,,,mistral/mistral-small,mistralai/mistral-small-2603,,global
+mistralai/mistral-small-24b-instruct-2501,Mistral Small 3,mistral,True,True,,,0.0773,0.1237,0.0889,openrouter,0.0889,openrouter,DeepInfra,,,,,,,,,,,,mistralai/mistral-small-24b-instruct-2501,,global
+mistralai/mistral-small-3.1-24b-instruct,Mistral Small 3.1 24B,mistral,True,True,,,0.5428,0.8583,0.6217,openrouter,0.6217,openrouter,Cloudflare,,,,,,,,,,,,mistralai/mistral-small-3.1-24b-instruct,,global
+mistralai/mistral-small-3.2-24b-instruct,Mistral Small 3.2 24B,mistral,True,True,,,0.116,0.3093,0.1643,openrouter,0.1643,openrouter,DeepInfra,,,,,,,,,,,,mistralai/mistral-small-3.2-24b-instruct,,global
+mistralai/pixtral-large-2502,Pixtral Large 2502,mistral,True,False,,,3.0931,9.2793,4.6397,openrouter,4.6397,openrouter,Amazon Bedrock,,,,,,,,,,,,mistralai/pixtral-large-2502,,global
+mistralai/voxtral-small-24b-2507,Voxtral Small 24B 2507,mistral,True,True,,,0.1547,0.464,0.232,openrouter,0.232,openrouter,Mistral,,,,,,,,,,,,mistralai/voxtral-small-24b-2507,,global
+mixedbread/toast-1,Toast 1,mixedbread,True,,,,0.464,1.1135,0.6264,vercel,0.6264,vercel,mixedbread,,,,,,,,,,,mixedbread/toast-1,,,global
+moonshotai/kimi-k2.5,Kimi K2.5,moonshotai,True,True,,,0.9279,4.6397,1.8559,vercel,1.8559,vercel,bedrock,1.5466,SiliconFlow,int4,,,,,,,,moonshotai/kimi-k2.5,moonshotai/kimi-k2.5,,global
+moonshotai/kimi-k2.6,Kimi K2.6,moonshotai,True,True,,,1.4692,6.1862,2.6485,vercel,1.5891,openrouter,DigitalOcean,2.0724,CoreWeave,fp4,,,,,,,,moonshotai/kimi-k2.6,moonshotai/kimi-k2.6,,global
+moonshotai/kimi-k2.7-code,Kimi K2.7 Code,moonshotai,True,True,,,1.4692,6.1862,2.6485,vercel,2.4658,openrouter,SiliconFlow,1.8559,CoreWeave,int4,,,,,,,,moonshotai/kimi-k2.7-code,moonshotai/kimi-k2.7-code,,global
+moonshotai/kimi-k2.7-code-highspeed,Kimi K2.7 Code High Speed,moonshotai,True,,,,2.9384,12.3724,5.2969,vercel,5.2969,vercel,moonshotai,,,,,,,,,,,moonshotai/kimi-k2.7-code-highspeed,,,global
+moonshotai/kimi-k3,Kimi K3,moonshotai,True,True,,,4.6397,23.1983,9.2793,vercel,4.6397,openrouter,Fireworks,4.0319,Wafer,mxfp4,,,,,,,,moonshotai/kimi-k3,moonshotai/kimi-k3,,global
+moonshotai/kimi-k3-fast,Kimi K3 Fast,moonshotai,True,,,,9.2793,34.7974,15.6588,vercel,13.919,vercel,fireworks,,,,,,,,,,,moonshotai/kimi-k3-fast,,,global
+moonshotai/kimi-k3.1-pro-highspeed,Kimi K3.1 Pro Highspeed,moonshotai,True,,,,6.1862,30.931,12.3724,vercel,12.3724,vercel,alibaba,,,,,,,,,,,moonshotai/kimi-k3.1-pro-highspeed,,,global
+morph/morph-v3-fast,Morph V3 Fast,morph,True,False,,,1.2372,1.8559,1.3919,vercel,1.3919,vercel,morph,,,,,,,,,,,morph/morph-v3-fast,morph/morph-v3-fast,,global
+morph/morph-v3-large,Morph V3 Large,morph,True,False,,,1.3919,2.9384,1.7785,vercel,1.7785,vercel,morph,,,,,,,,,,,morph/morph-v3-large,morph/morph-v3-large,,global
+motif-technologies/motif-3,Motif 3,motif-technologies,True,True,,,0.464,1.8559,0.8119,openrouter,0.8119,openrouter,KT,,,,,,,,,,,,motif-technologies/motif-3,,global
+nex-agi/nex-ic,Nex-IC,nex-agi,True,True,,,0.9279,3.7117,1.6239,openrouter,1.6239,openrouter,Nex AGI,,,,,,,,,,,,nex-agi/nex-ic,,global
+nousresearch/hermes-4-405b,Hermes 4 405B,nousresearch,True,True,,,1.5466,4.6397,2.3198,openrouter,2.3198,openrouter,Nebius,,,,,,,,,,,,nousresearch/hermes-4-405b,,global
+nvidia/nemotron-3-nano-30b-a3b,Nemotron 3 Nano 30B A3B,nvidia,True,True,,,0.0928,0.3712,0.1624,openrouter,0.1624,openrouter,Nebius,,,,,,,,,,,,nvidia/nemotron-3-nano-30b-a3b,,global
+nvidia/nemotron-3-super-120b-a12b,NVIDIA Nemotron 3 Super 120B A12B,nvidia,True,True,,,0.232,1.0053,0.4253,vercel,0.2416,openrouter,DeepInfra,,,,,,,,,,,nvidia/nemotron-3-super-120b-a12b,nvidia/nemotron-3-super-120b-a12b,,global
+nvidia/nemotron-3-ultra-550b-a55b,Nemotron 3 Ultra,nvidia,True,True,,,0.9279,3.7117,1.6239,vercel,0.8119,openrouter,Fireworks,1.4306,deepinfra,fp4,,,,,,,,nvidia/nemotron-3-ultra-550b-a55b,nvidia/nemotron-3-ultra-550b-a55b,,global
+nvidia/nemotron-3.5-lightning,Nemotron 3.5 Lightning 30B,nvidia,True,True,,,0.0928,0.2474,0.1315,vercel,0.0677,openrouter,Fireworks,0.0603,Darkbloom,int4,,,,,,,,nvidia/nemotron-3.5-lightning,nvidia/nemotron-3.5-lightning,,global
+nvidia/nemotron-3.5-lightning-free,Nemotron 3.5 Lightning Free,nvidia,True,,,,0.0,0.0,0.0,vercel,,,,,,,,,,,,,,nvidia/nemotron-3.5-lightning-free,,,global
+nvidia/nemotron-nano-12b-v2-vl,Nvidia Nemotron Nano 12B V2 VL,nvidia,True,,,,0.3093,0.9279,0.464,vercel,0.464,vercel,bedrock,,,,,,,,,,,nvidia/nemotron-nano-12b-v2-vl,,,global
+nvidia/nemotron-nano-9b-v2,Nvidia Nemotron Nano 9B V2,nvidia,True,,,,0.0928,0.3557,0.1585,vercel,0.1585,vercel,bedrock,,,,,,,,,,,nvidia/nemotron-nano-9b-v2,,,global
+openai/gpt-4.1,GPT-4.1,openai,True,False,,,3.0931,12.3724,5.4129,vercel,5.4129,vercel,azure,,,,,,,,,,,openai/gpt-4.1,openai/gpt-4.1,,global
+openai/gpt-4.1-batch,GPT-4.1 (Batch),openai,True,,,,1.5466,6.1862,2.7065,vercel,2.7065,vercel,,,,,,,,,,,,openai/gpt-4.1-batch,,,global
+openai/gpt-4.1-fast,GPT-4.1 (Fast),openai,True,,,,5.4129,21.6517,9.4726,vercel,9.4726,vercel,openai,,,,,,,,,,,openai/gpt-4.1-fast,,,global
+openai/gpt-4.1-mini,GPT-4.1 mini,openai,True,False,,,0.6186,2.4745,1.0826,vercel,1.0826,vercel,azure,,,,,,,,,,,openai/gpt-4.1-mini,openai/gpt-4.1-mini,,global
+openai/gpt-4.1-mini-batch,GPT-4.1 mini (Batch),openai,True,,,,0.3093,1.2372,0.5413,vercel,0.5413,vercel,,,,,,,,,,,,openai/gpt-4.1-mini-batch,,,global
+openai/gpt-4.1-mini-fast,GPT-4.1 mini (Fast),openai,True,,,,1.0826,4.3303,1.8945,vercel,1.8945,vercel,openai,,,,,,,,,,,openai/gpt-4.1-mini-fast,,,global
+openai/gpt-4.1-nano,GPT-4.1 nano,openai,True,False,,,0.1547,0.6186,0.2706,vercel,0.2706,vercel,azure,,,,,,,,,,,openai/gpt-4.1-nano,openai/gpt-4.1-nano,,global
+openai/gpt-4o,GPT-4o,openai,True,False,,,3.8664,15.4655,6.7662,vercel,6.7662,vercel,azure,,,,,,,,,,,openai/gpt-4o,openai/gpt-4o,,global
+openai/gpt-4o-2024-05-13,GPT-4o (2024-05-13),openai,True,False,,,7.7328,23.1983,11.5991,openrouter,11.5991,openrouter,Azure,,,,,,,,,,,,openai/gpt-4o-2024-05-13,,global
+openai/gpt-4o-2024-08-06,GPT-4o (2024-08-06),openai,True,False,,,3.8664,15.4655,6.7662,openrouter,6.7662,openrouter,Azure,,,,,,,,,,,,openai/gpt-4o-2024-08-06,,global
+openai/gpt-4o-2024-11-20,GPT-4o (2024-11-20),openai,True,False,,,3.8664,15.4655,6.7662,openrouter,6.7662,openrouter,OpenAI,,,,,,,,,,,,openai/gpt-4o-2024-11-20,,global
+openai/gpt-4o-batch,GPT-4o (Batch),openai,True,,,,1.9332,7.7328,3.3831,vercel,3.3831,vercel,,,,,,,,,,,,openai/gpt-4o-batch,,,global
+openai/gpt-4o-fast,GPT-4o (Fast),openai,True,,,,6.5728,26.2914,11.5025,vercel,11.5025,vercel,openai,,,,,,,,,,,openai/gpt-4o-fast,,,global
+openai/gpt-4o-mini,GPT-4o mini,openai,True,False,,,0.232,0.9279,0.406,vercel,0.406,vercel,azure,,,,,,,,,,,openai/gpt-4o-mini,openai/gpt-4o-mini,,global
+openai/gpt-4o-mini-2024-07-18,GPT-4o-mini (2024-07-18),openai,True,False,,,0.232,0.9279,0.406,openrouter,0.406,openrouter,OpenAI,,,,,,,,,,,,openai/gpt-4o-mini-2024-07-18,,global
+openai/gpt-4o-mini-batch,GPT-4o mini (Batch),openai,True,,,,0.116,0.464,0.203,vercel,0.203,vercel,,,,,,,,,,,,openai/gpt-4o-mini-batch,,,global
+openai/gpt-4o-mini-fast,GPT-4o mini (Fast),openai,True,,,,0.3866,1.5466,0.6766,vercel,0.6766,vercel,openai,,,,,,,,,,,openai/gpt-4o-mini-fast,,,global
+openai/gpt-5,GPT-5,openai,True,False,,,1.9332,15.4655,5.3163,vercel,5.3163,vercel,azure,,,,,,,,,,,openai/gpt-5,openai/gpt-5,,global
+openai/gpt-5-codex,GPT-5-Codex,openai,True,,,,1.9332,15.4655,5.3163,vercel,5.3163,vercel,azure,,,,,,,,,,,openai/gpt-5-codex,,,global
+openai/gpt-5-mini,GPT-5 mini,openai,True,False,,,0.3866,3.0931,1.0633,vercel,1.0633,vercel,azure,,,,,,,,,,,openai/gpt-5-mini,openai/gpt-5-mini,,global
+openai/gpt-5-nano,GPT-5 nano,openai,True,False,,,0.0773,0.6186,0.2127,vercel,0.2127,vercel,azure,,,,,,,,,,,openai/gpt-5-nano,openai/gpt-5-nano,,global
+openai/gpt-5.1,GPT-5.1,openai,True,False,,,1.9332,15.4655,5.3163,openrouter,5.3163,openrouter,Azure,,,,,,,,,,,,openai/gpt-5.1,,global
+openai/gpt-5.1-codex,GPT-5.1-Codex,openai,True,False,,,1.9332,15.4655,5.3163,vercel,5.3163,vercel,azure,,,,,,,,,,,openai/gpt-5.1-codex,openai/gpt-5.1-codex,,global
+openai/gpt-5.1-codex-max,GPT 5.1 Codex Max,openai,True,False,,,1.9332,15.4655,5.3163,vercel,5.3163,vercel,azure,,,,,,,,,,,openai/gpt-5.1-codex-max,openai/gpt-5.1-codex-max,,global
+openai/gpt-5.1-codex-mini,GPT 5.1 Codex Mini,openai,True,False,,,0.3866,3.0931,1.0633,vercel,1.0633,vercel,azure,,,,,,,,,,,openai/gpt-5.1-codex-mini,openai/gpt-5.1-codex-mini,,global
+openai/gpt-5.1-thinking,GPT 5.1 Thinking,openai,True,,,,1.9332,15.4655,5.3163,vercel,5.3163,vercel,azure,,,,,,,,,,,openai/gpt-5.1-thinking,,,global
+openai/gpt-5.1-thinking-fast,GPT 5.1 Thinking (Fast),openai,True,,,,3.8664,30.931,10.6325,vercel,10.6325,vercel,openai,,,,,,,,,,,openai/gpt-5.1-thinking-fast,,,global
+openai/gpt-5.2,GPT 5.2,openai,True,False,,,2.7065,21.6517,7.4428,vercel,7.4428,vercel,azure,,,,,,,,,,,openai/gpt-5.2,openai/gpt-5.2,,global
+openai/gpt-5.2-batch,GPT 5.2 (Batch),openai,True,,,,1.3532,10.8259,3.7214,vercel,3.7214,vercel,,,,,,,,,,,,openai/gpt-5.2-batch,,,global
+openai/gpt-5.2-chat,GPT-5.2 Chat,openai,True,False,,,2.7065,21.6517,7.4428,openrouter,7.4428,openrouter,,,,,,,,,,,,,openai/gpt-5.2-chat,,global
+openai/gpt-5.2-codex,GPT 5.2 Codex,openai,True,False,,,2.7065,21.6517,7.4428,vercel,7.4428,vercel,azure,,,,,,,,,,,openai/gpt-5.2-codex,openai/gpt-5.2-codex,,global
+openai/gpt-5.2-fast,GPT 5.2 (Fast),openai,True,,,,5.4129,43.3034,14.8856,vercel,14.8856,vercel,openai,,,,,,,,,,,openai/gpt-5.2-fast,,,global
+openai/gpt-5.2-pro,GPT 5.2 ,openai,True,False,,,32.4776,259.8206,89.3133,vercel,89.3133,vercel,openai,,,,,,,,,,,openai/gpt-5.2-pro,openai/gpt-5.2-pro,,global
+openai/gpt-5.3-codex,GPT 5.3 Codex,openai,True,False,,,2.7065,21.6517,7.4428,vercel,7.4428,vercel,azure,,,,,,,,,,,openai/gpt-5.3-codex,openai/gpt-5.3-codex,,global
+openai/gpt-5.3-codex-fast,GPT 5.3 Codex (Fast),openai,True,,,,5.4129,43.3034,14.8856,vercel,14.8856,vercel,openai,,,,,,,,,,,openai/gpt-5.3-codex-fast,,,global
+openai/gpt-5.4,GPT 5.4,openai,True,False,,,3.8664,23.1983,8.6994,vercel,8.6994,vercel,azure,,,,,,,,,,,openai/gpt-5.4,openai/gpt-5.4,,global
+openai/gpt-5.4-batch,GPT 5.4 (Batch),openai,True,,,,1.9332,11.5991,4.3497,vercel,4.3497,vercel,,,,,,,,,,,,openai/gpt-5.4-batch,,,global
+openai/gpt-5.4-fast,GPT 5.4 (Fast),openai,True,,,,7.7328,46.3965,17.3987,vercel,17.3987,vercel,openai,,,,,,,,,,,openai/gpt-5.4-fast,,,global
+openai/gpt-5.4-image-2,GPT-5.4 Image 2,openai,True,False,,,12.3724,23.1983,15.0789,openrouter,15.0789,openrouter,OpenAI,,,,,,,,,,,,openai/gpt-5.4-image-2,,global
+openai/gpt-5.4-mini,GPT 5.4 Mini,openai,True,False,,,1.1599,6.9595,2.6098,vercel,2.6098,vercel,azure,,,,,,,,,,,openai/gpt-5.4-mini,openai/gpt-5.4-mini,,global
+openai/gpt-5.4-mini-batch,GPT 5.4 Mini (Batch),openai,True,,,,0.58,3.4797,1.3049,vercel,1.3049,vercel,,,,,,,,,,,,openai/gpt-5.4-mini-batch,,,global
+openai/gpt-5.4-mini-fast,GPT 5.4 Mini (Fast),openai,True,,,,2.3198,13.919,5.2196,vercel,5.2196,vercel,openai,,,,,,,,,,,openai/gpt-5.4-mini-fast,,,global
+openai/gpt-5.4-nano,GPT 5.4 Nano,openai,True,False,,,0.3093,1.9332,0.7153,vercel,0.7153,vercel,azure,,,,,,,,,,,openai/gpt-5.4-nano,openai/gpt-5.4-nano,,global
+openai/gpt-5.4-nano-batch,GPT 5.4 Nano (Batch),openai,True,,,,0.1547,0.9666,0.3576,vercel,0.3576,vercel,,,,,,,,,,,,openai/gpt-5.4-nano-batch,,,global
+openai/gpt-5.4-pro,GPT 5.4 Pro,openai,True,False,,,46.3965,278.3792,104.3922,vercel,104.3922,vercel,azure,,,,,,,,,,,openai/gpt-5.4-pro,openai/gpt-5.4-pro,,global
+openai/gpt-5.5,GPT 5.5,openai,True,False,,,7.7328,46.3965,17.3987,vercel,17.3987,vercel,azure,,,,,,,,,,,openai/gpt-5.5,openai/gpt-5.5,,global
+openai/gpt-5.5-batch,GPT 5.5 (Batch),openai,True,,,,3.8664,23.1983,8.6994,vercel,8.6994,vercel,,,,,,,,,,,,openai/gpt-5.5-batch,,,global
+openai/gpt-5.5-fast,GPT 5.5 (Fast),openai,True,,,,19.3319,115.9913,43.4968,vercel,43.4968,vercel,openai,,,,,,,,,,,openai/gpt-5.5-fast,,,global
+openai/gpt-5.5-pro,GPT 5.5 Pro,openai,True,False,,,46.3965,278.3792,104.3922,vercel,104.3922,vercel,openai,,,,,,,,,,,openai/gpt-5.5-pro,openai/gpt-5.5-pro,,global
+openai/gpt-5.5-pro-batch,GPT 5.5 Pro (Batch),openai,True,,,,23.1983,139.1896,52.1961,vercel,52.1961,vercel,,,,,,,,,,,,openai/gpt-5.5-pro-batch,,,global
+openai/gpt-5.6-cyber,GPT-5.6 Cyber,openai,True,False,,,19.3319,115.9913,43.4968,openrouter,43.4968,openrouter,,,,,,,,,,,,,openai/gpt-5.6-cyber,,global
+openai/gpt-5.6-luna,GPT 5.6 Luna,openai,True,False,,,0.3093,1.8559,0.6959,vercel,0.6959,vercel,azure,,,,,,,,,,,openai/gpt-5.6-luna,openai/gpt-5.6-luna,,global
+openai/gpt-5.6-luna-batch,GPT 5.6 Luna (Batch),openai,True,,,,0.1547,0.9279,0.348,vercel,0.348,vercel,,,,,,,,,,,,openai/gpt-5.6-luna-batch,,,global
+openai/gpt-5.6-luna-fast,GPT 5.6 Luna (Fast),openai,True,,,,0.6186,3.7117,1.3919,vercel,1.3919,vercel,openai,,,,,,,,,,,openai/gpt-5.6-luna-fast,,,global
+openai/gpt-5.6-luna-pro,GPT-5.6 Luna Pro,openai,True,False,,,0.3093,1.8559,0.6959,openrouter,0.6959,openrouter,Azure,,,,,,,,,,,,openai/gpt-5.6-luna-pro,,global
+openai/gpt-5.6-sol,GPT 5.6 Sol,openai,True,False,,,7.7328,46.3965,17.3987,vercel,17.3987,vercel,azure,,,,,,,,,,,openai/gpt-5.6-sol,openai/gpt-5.6-sol,,global
+openai/gpt-5.6-sol-batch,GPT 5.6 Sol (Batch),openai,True,,,,3.8664,23.1983,8.6994,vercel,8.6994,vercel,,,,,,,,,,,,openai/gpt-5.6-sol-batch,,,global
+openai/gpt-5.6-sol-fast,GPT 5.6 Sol (Fast),openai,True,,,,15.4655,92.7931,34.7974,vercel,34.7974,vercel,openai,,,,,,,,,,,openai/gpt-5.6-sol-fast,,,global
+openai/gpt-5.6-sol-pro,GPT-5.6 Sol Pro,openai,True,False,,,7.7328,46.3965,17.3987,openrouter,17.3987,openrouter,Azure,,,,,,,,,,,,openai/gpt-5.6-sol-pro,,global
+openai/gpt-5.6-terra,GPT 5.6 Terra,openai,True,False,,,3.0931,18.5586,6.9595,vercel,6.9595,vercel,azure,,,,,,,,,,,openai/gpt-5.6-terra,openai/gpt-5.6-terra,,global
+openai/gpt-5.6-terra-batch,GPT 5.6 Terra (Batch),openai,True,,,,1.5466,9.2793,3.4797,vercel,3.4797,vercel,,,,,,,,,,,,openai/gpt-5.6-terra-batch,,,global
+openai/gpt-5.6-terra-fast,GPT 5.6 Terra (Fast),openai,True,,,,6.1862,37.1172,13.919,vercel,13.919,vercel,openai,,,,,,,,,,,openai/gpt-5.6-terra-fast,,,global
+openai/gpt-5.6-terra-pro,GPT-5.6 Terra Pro,openai,True,False,,,3.0931,18.5586,6.9595,openrouter,6.9595,openrouter,Azure,,,,,,,,,,,,openai/gpt-5.6-terra-pro,,global
+openai/gpt-6-astra,GPT-6 Astra,openai,True,False,,,15.4655,77.3276,30.931,vercel,30.931,vercel,azure,,,,,,,,,,,openai/gpt-6-astra,openai/gpt-6-astra,,global
+openai/gpt-6-astra-batch,GPT-6 Astra (Batch),openai,True,,,,7.7328,38.6638,15.4655,vercel,15.4655,vercel,,,,,,,,,,,,openai/gpt-6-astra-batch,,,global
+openai/gpt-6-astra-fast,GPT-6 Astra (Fast),openai,True,,,,30.931,154.6551,61.862,vercel,61.862,vercel,openai,,,,,,,,,,,openai/gpt-6-astra-fast,,,global
+openai/gpt-6-astra-pro,GPT-6 Astra Pro,openai,True,False,,,15.4655,77.3276,30.931,openrouter,30.931,openrouter,Azure,,,,,,,,,,,,openai/gpt-6-astra-pro,,global
+openai/gpt-6-luna-batch,GPT-6 Luna (Batch),openai,True,,,,0.0773,0.3866,0.1547,vercel,0.1547,vercel,,,,,,,,,,,,openai/gpt-6-luna-batch,,,global
+openai/gpt-6-luna-fast,GPT-6 Luna (Fast),openai,True,,,,0.3093,1.5466,0.6186,vercel,0.6186,vercel,openai,,,,,,,,,,,openai/gpt-6-luna-fast,,,global
+openai/gpt-6-luna-pro,GPT-6 Luna Pro,openai,True,False,,,0.1547,0.7733,0.3093,openrouter,0.3093,openrouter,OpenAI,,,,,,,,,,,,openai/gpt-6-luna-pro,,global
+openai/gpt-6-sol,GPT-6 Sol,openai,True,False,,,3.0931,15.4655,6.1862,vercel,6.1862,vercel,azure,,,,,,,,,,,openai/gpt-6-sol,openai/gpt-6-sol,,global
+openai/gpt-6-sol-batch,GPT-6 Sol (Batch),openai,True,,,,1.5466,7.7328,3.0931,vercel,3.0931,vercel,,,,,,,,,,,,openai/gpt-6-sol-batch,,,global
+openai/gpt-6-sol-fast,GPT-6 Sol (Fast),openai,True,,,,6.1862,30.931,12.3724,vercel,12.3724,vercel,openai,,,,,,,,,,,openai/gpt-6-sol-fast,,,global
+openai/gpt-6-sol-pro,GPT-6 Sol Pro,openai,True,False,,,3.0931,15.4655,6.1862,openrouter,6.1862,openrouter,OpenAI,,,,,,,,,,,,openai/gpt-6-sol-pro,,global
+openai/gpt-6.1-sol,GPT-6.1 Sol,openai,True,False,,,3.0931,15.4655,6.1862,vercel,6.1862,vercel,azure,,,,,,,,,,,openai/gpt-6.1-sol,openai/gpt-6.1-sol,,global
+openai/gpt-6.1-sol-batch,GPT-6.1 Sol (Batch),openai,True,,,,1.5466,7.7328,3.0931,vercel,3.0931,vercel,,,,,,,,,,,,openai/gpt-6.1-sol-batch,,,global
+openai/gpt-6.1-sol-fast,GPT-6.1 Sol (Fast),openai,True,,,,6.1862,30.931,12.3724,vercel,12.3724,vercel,openai,,,,,,,,,,,openai/gpt-6.1-sol-fast,,,global
+openai/gpt-6.1-sol-pro,GPT-6.1 Sol Pro,openai,True,False,,,3.0931,15.4655,6.1862,openrouter,6.1862,openrouter,Azure,,,,,,,,,,,,openai/gpt-6.1-sol-pro,,global
+openai/gpt-6.1-terra-fast,GPT-6.1 Terra (Fast),openai,True,,,,3.0931,15.4655,6.1862,vercel,6.1862,vercel,openai,,,,,,,,,,,openai/gpt-6.1-terra-fast,,,global
+openai/gpt-6.1-terra-pro,GPT-6.1 Terra Pro,openai,True,False,,,1.5466,7.7328,3.0931,openrouter,3.0931,openrouter,Azure,,,,,,,,,,,,openai/gpt-6.1-terra-pro,,global
+openai/gpt-6.2-astra,GPT-6.2 Astra,openai,True,False,,,12.3724,61.862,24.7448,vercel,24.7448,vercel,azure,,,,,,,,,,,openai/gpt-6.2-astra,openai/gpt-6.2-astra,,global
+openai/gpt-6.2-astra-fast,GPT-6.2 Astra (Fast),openai,True,,,,24.7448,123.7241,49.4896,vercel,49.4896,vercel,openai,,,,,,,,,,,openai/gpt-6.2-astra-fast,,,global
+openai/gpt-6.2-astra-pro,GPT-6.2 Astra Pro,openai,True,False,,,12.3724,61.862,24.7448,openrouter,24.7448,openrouter,OpenAI,,,,,,,,,,,,openai/gpt-6.2-astra-pro,,global
+openai/gpt-6.2-sol-fast,GPT-6.2 Sol (Fast),openai,True,,,,6.1862,30.931,12.3724,vercel,12.3724,vercel,openai,,,,,,,,,,,openai/gpt-6.2-sol-fast,,,global
+openai/gpt-6.2-sol-pro,GPT-6.2 Sol Pro,openai,True,False,,,3.0931,15.4655,6.1862,openrouter,6.1862,openrouter,OpenAI,,,,,,,,,,,,openai/gpt-6.2-sol-pro,,global
+openai/gpt-6.3-astra-fast,GPT-6.3 Astra (Fast),openai,True,,,,24.7448,123.7241,49.4896,vercel,49.4896,vercel,openai,,,,,,,,,,,openai/gpt-6.3-astra-fast,,,global
+openai/gpt-audio,GPT Audio,openai,True,False,,,3.8664,15.4655,6.7662,openrouter,6.7662,openrouter,OpenAI,,,,,,,,,,,,openai/gpt-audio,,global
+openai/gpt-audio-mini,GPT Audio Mini,openai,True,False,,,0.9279,3.7117,1.6239,openrouter,1.6239,openrouter,OpenAI,,,,,,,,,,,,openai/gpt-audio-mini,,global
+openai/gpt-chat-latest,GPT Chat Latest,openai,True,False,,,7.7328,46.3965,17.3987,openrouter,17.3987,openrouter,OpenAI,,,,,,,,,,,,openai/gpt-chat-latest,,global
+openai/gpt-oss-120b,GPT OSS 120B,openai,True,True,,,0.1547,0.7733,0.3093,vercel,0.1086,openrouter,DeepInfra,0.0928,Near AI,fp4,,,,,,,,openai/gpt-oss-120b,openai/gpt-oss-120b,,global
+openai/gpt-oss-20b,GPT OSS 20B,openai,True,True,,,0.0464,0.2165,0.0889,vercel,0.0889,vercel,deepinfra,0.0526,Darkbloom,fp4,,,,,,,,openai/gpt-oss-20b,openai/gpt-oss-20b,,global
+openai/gpt-oss-safeguard-120b,GPT OSS Safeguard 120B,openai,True,,,,0.232,0.9279,0.406,vercel,0.406,vercel,bedrock,,,,,,,,,,,openai/gpt-oss-safeguard-120b,,,global
+openai/gpt-oss-safeguard-20b,GPT OSS Safeguard 20B,openai,True,True,,,0.1083,0.3093,0.1585,vercel,0.1585,vercel,bedrock,,,,,,,,,,,openai/gpt-oss-safeguard-20b,openai/gpt-oss-safeguard-20b,,global
+openai/o3-mini,o3-mini,openai,True,,,,1.7012,6.8048,2.9771,vercel,2.9771,vercel,azure,,,,,,,,,,,openai/o3-mini,,,global
+paperinstruments/ultramarine-1-flash,Ultramarine 1 Flash,paperinstruments,True,,,,0.232,0.7733,0.3673,vercel,0.3673,vercel,fireworks,,,,,,,,,,,paperinstruments/ultramarine-1-flash,,,global
+particle-ai/particle-1,Particle-1,particle-ai,True,False,,,0.1083,0.7733,0.2745,openrouter,0.2745,openrouter,Particle AI,,,,,,,,,,,,particle-ai/particle-1,,global
+particle/particle-1,Particle-1,particle,True,,,,0.1083,0.7733,0.2745,vercel,0.2745,vercel,particle,,,,,,,,,,,particle/particle-1,,,global
+perceptron/perceptron-mk1,Perceptron Mk1,perceptron,True,False,,,0.232,2.3198,0.7539,openrouter,0.7539,openrouter,Perceptron,,,,,,,,,,,,perceptron/perceptron-mk1,,global
+perceptron/perceptron-mk1.5,Perceptron Mk1.5,perceptron,True,False,,,0.232,2.3198,0.7539,openrouter,0.7539,openrouter,Perceptron,,,,,,,,,,,,perceptron/perceptron-mk1.5,,global
+perplexity/sonar,Sonar,perplexity,True,False,,,0.3866,3.8664,1.2566,vercel,1.2566,vercel,perplexity,,,,,,,,,,,perplexity/sonar,perplexity/sonar,,global
+perplexity/sonar-deep-research,Sonar Deep Research,perplexity,True,False,,,3.0931,12.3724,5.4129,openrouter,5.4129,openrouter,Perplexity,,,,,,,,,,,,perplexity/sonar-deep-research,,global
+perplexity/sonar-pro,Sonar Pro,perplexity,True,False,,,4.6397,23.1983,9.2793,openrouter,9.2793,openrouter,Perplexity,,,,,,,,,,,,perplexity/sonar-pro,,global
+perplexity/sonar-pro-search,Sonar Pro Search,perplexity,True,False,,,4.6397,23.1983,9.2793,openrouter,9.2793,openrouter,Perplexity,,,,,,,,,,,,perplexity/sonar-pro-search,,global
+perplexity/sonar-reasoning-pro,Sonar Reasoning Pro,perplexity,True,False,,,3.0931,12.3724,5.4129,openrouter,5.4129,openrouter,Perplexity,,,,,,,,,,,,perplexity/sonar-reasoning-pro,,global
+prime-intellect/intellect-4,INTELLECT-4,prime-intellect,True,True,,,0.1547,0.6186,0.2706,openrouter,,,,0.2706,PrimeIntellect,mxfp8,,,,,,,,,prime-intellect/intellect-4,,global
+prism-ml/ternary-bonsai-2-27b,Ternary Bonsai 2 27B,prism-ml,True,True,,,0.116,0.7733,0.2803,openrouter,,,,0.2803,Darkbloom,int4,,,,,,,,,prism-ml/ternary-bonsai-2-27b,,global
+prism-ml/ternary-bonsai-2-9b,Ternary Bonsai 2 9B,prism-ml,True,True,,,0.1237,0.2011,0.1431,openrouter,,,,0.1431,Darkbloom,int4,,,,,,,,,prism-ml/ternary-bonsai-2-9b,,global
+quiverai/arrow-2,Arrow 2,quiverai,True,,,,6.1862,30.931,12.3724,vercel,12.3724,vercel,quiverai,,,,,,,,,,,quiverai/arrow-2,,,global
+quiverai/arrow-2-telos,Arrow 2 Telos,quiverai,True,,,,9.2793,46.3965,18.5586,vercel,18.5586,vercel,quiverai,,,,,,,,,,,quiverai/arrow-2-telos,,,global
+quiverai/arrow-2.5,Arrow 2.5,quiverai,True,,,,6.1862,30.931,12.3724,vercel,12.3724,vercel,quiverai,,,,,,,,,,,quiverai/arrow-2.5,,,global
+quiverai/arrow-2.5-telos,Arrow 2.5 Telos,quiverai,True,,,,9.2793,46.3965,18.5586,vercel,18.5586,vercel,quiverai,,,,,,,,,,,quiverai/arrow-2.5-telos,,,global
+qwen/qwen-2.5-72b-instruct,Qwen2.5 72B Instruct,alibaba,True,True,,,0.5568,0.6186,0.5722,openrouter,0.5722,openrouter,DeepInfra,,,,,,,,,,,,qwen/qwen-2.5-72b-instruct,,global
+qwen/qwen-2.5-coder-32b-instruct,Qwen2.5 Coder 32B Instruct,alibaba,True,True,,,1.0207,1.5466,1.1522,openrouter,1.1522,openrouter,Cloudflare,,,,,,,,,,,,qwen/qwen-2.5-coder-32b-instruct,,global
+qwen/qwen-plus,Qwen-Plus,alibaba,True,False,,,0.4021,1.2063,0.6032,openrouter,0.6032,openrouter,Alibaba,,,,,,,,,,,,qwen/qwen-plus,,global
+qwen/qwen2.5-vl-72b-instruct,Qwen2.5 VL 72B Instruct,alibaba,True,True,,,1.2372,1.5466,1.3146,openrouter,1.3146,openrouter,Parasail,,,,,,,,,,,,qwen/qwen2.5-vl-72b-instruct,,global
+qwen/qwen3-235b-a22b-2507,Qwen3 235B A22B Instruct 2507,alibaba,True,True,,,0.1392,0.8506,0.317,openrouter,0.317,openrouter,DeepInfra,,,,,,,,,,,,qwen/qwen3-235b-a22b-2507,,global
+qwen/qwen3-30b-a3b-instruct-2507,Qwen3 30B A3B Instruct 2507,alibaba,True,True,,,0.1547,0.464,0.232,openrouter,0.2204,openrouter,SiliconFlow,,,,,,,,,,,,qwen/qwen3-30b-a3b-instruct-2507,,global
+qwen/qwen3-coder,Qwen3 Coder 480B A35B,alibaba,True,True,,,0.464,1.5466,0.7346,openrouter,,,,0.7346,DeepInfra,fp4,,,,,,,,,qwen/qwen3-coder,,global
+qwen/qwen3-coder-flash,Qwen3 Coder Flash,alibaba,True,False,,,0.3016,1.5079,0.6032,openrouter,0.6032,openrouter,Alibaba,,,,,,,,,,,,qwen/qwen3-coder-flash,,global
+qwen/qwen3-vl-235b-a22b-instruct,Qwen3 VL 235B A22B Instruct,alibaba,True,True,,,0.3248,2.9384,0.9782,openrouter,0.5722,openrouter,DeepInfra,,,,,,,,,,,,qwen/qwen3-vl-235b-a22b-instruct,,global
+qwen/qwen3-vl-30b-a3b-instruct,Qwen3 VL 30B A3B Instruct,alibaba,True,True,,,0.232,0.9279,0.406,openrouter,0.406,openrouter,DeepInfra,,,,,,,,,,,,qwen/qwen3-vl-30b-a3b-instruct,,global
+qwen/qwen3-vl-8b-instruct,Qwen3 VL 8B Instruct,alibaba,True,True,,,0.3866,1.1599,0.58,openrouter,0.58,openrouter,Parasail,,,,,,,,,,,,qwen/qwen3-vl-8b-instruct,,global
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B-A10B,alibaba,True,True,,,0.4021,3.2168,1.1058,openrouter,1.1058,openrouter,Alibaba,,,,,,,,,,,,qwen/qwen3.5-122b-a10b,,global
+qwen/qwen3.5-27b,Qwen3.5-27B,alibaba,True,True,,,0.4021,4.021,1.3068,openrouter,0.8293,openrouter,Alibaba,,,,,,,,,,,,qwen/qwen3.5-27b,,global
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B-A3B,alibaba,True,True,,,0.1005,1.1599,0.3654,openrouter,0.549,openrouter,DeepInfra,0.3654,Darkbloom,fp4,,,,,,,,,qwen/qwen3.5-35b-a3b,,global
+qwen/qwen3.5-397b-a17b,Qwen3.5 397B A17B,alibaba,True,True,,,0.6959,4.6397,1.6819,openrouter,1.3571,openrouter,Alibaba,,,,,,,,,,,,qwen/qwen3.5-397b-a17b,,global
+qwen/qwen3.5-9b,Qwen3.5-9B,alibaba,True,True,,,0.1315,0.1933,0.1469,openrouter,0.1469,openrouter,PrimeIntellect,0.1319,Darkbloom,fp4,,,,,,,,,qwen/qwen3.5-9b,,global
+qwen/qwen3.5-flash-02-23,Qwen3.5-Flash,alibaba,True,False,,,0.1005,0.4021,0.1759,openrouter,0.1759,openrouter,Alibaba,,,,,,,,,,,,qwen/qwen3.5-flash-02-23,,global
+qwen/qwen3.5-plus-02-15,Qwen3.5 Plus 2026-02-15,alibaba,True,False,,,0.4021,2.4126,0.9047,openrouter,0.9047,openrouter,Alibaba,,,,,,,,,,,,qwen/qwen3.5-plus-02-15,,global
+qwen/qwen3.6-flash,Qwen3.6 Flash,alibaba,True,False,,,0.29,1.7399,0.6525,openrouter,0.6525,openrouter,Alibaba,,,,,,,,,,,,qwen/qwen3.6-flash,,global
+radixark/daisyrose-27b,DaisyRose 27B,radixark,True,True,,,0.3093,3.8664,1.1986,openrouter,1.1986,openrouter,DeepInfra,,,,,,,,,,,,radixark/daisyrose-27b,,global
+recursive/flint-v1.1,Flint v1.1,recursive,True,,,,0.0,0.0,0.0,vercel,,,,,,,,,,,,,,recursive/flint-v1.1,,,global
+reflection/beam,Beam 1.0,reflection,True,,,,0.1933,0.6186,0.2996,vercel,0.2996,vercel,reflection,,,,,,,,,,,reflection/beam,,,global
+reflection/beam-contributor,Beam 1.0 Contributor,reflection,True,,,,0.0,0.0,0.0,vercel,,,,,,,,,,,,,,reflection/beam-contributor,,,global
+rekaai/reka-edge,Reka Edge,rekaai,True,True,,,0.1547,0.1547,0.1547,openrouter,0.1547,openrouter,Reka,,,,,,,,,,,,rekaai/reka-edge,,global
+rekaai/reka-flash-3,Reka Flash 3,rekaai,True,True,,,0.1547,0.3093,0.1933,openrouter,0.1933,openrouter,Reka,,,,,,,,,,,,rekaai/reka-flash-3,,global
+relace/relace-apply-3,Relace Apply 3,relace,True,False,,,1.3146,1.9332,1.4692,openrouter,1.4692,openrouter,Relace,,,,,,,,,,,,relace/relace-apply-3,,global
+relace/relace-search,Relace Search,relace,True,False,,,1.5466,4.6397,2.3198,openrouter,2.3198,openrouter,Relace,,,,,,,,,,,,relace/relace-search,,global
+ricursiveai/ripple-65b-preview,Ripple 65B Preview,ricursiveai,True,True,,,0.3093,0.9279,0.464,openrouter,0.464,openrouter,Together,,,,,,,,,,,,ricursiveai/ripple-65b-preview,,global
+sakana/fugu-max,Fugu Max,sakana,True,False,,,3.0931,9.2793,4.6397,vercel,4.6397,vercel,sakana,,,,,,,,,,,sakana/fugu-max,sakana/fugu-max,,global
+sakana/fugu-ultra,Fugu Ultra,sakana,True,False,,,7.7328,46.3965,17.3987,vercel,17.3987,vercel,sakana,,,,,,,,,,,sakana/fugu-ultra,sakana/fugu-ultra,,global
+sakana/fugu-ultra-v2,Fugu Ultra v2,sakana,True,False,,,7.7328,46.3965,17.3987,vercel,17.3987,vercel,sakana,,,,,,,,,,,sakana/fugu-ultra-v2,sakana/fugu-ultra-v2,,global
+sakana/namazu,Sakana Namazu,sakana,True,,,,2.9384,9.2793,4.5237,vercel,4.5237,vercel,sakana,,,,,,,,,,,sakana/namazu,,,global
+sakana/sakana-namazu,Sakana Namazu,sakana,True,False,,,2.9384,9.2793,4.5237,openrouter,4.5237,openrouter,Sakana AI,,,,,,,,,,,,sakana/sakana-namazu,,global
+sao10k/l3-lunaris-8b,Llama 3 8B Lunaris,sao10k,True,True,,,0.0619,0.0773,0.0657,openrouter,0.0657,openrouter,Parasail,,,,,,,,,,,,sao10k/l3-lunaris-8b,,global
+scaledown/extract,Extract,scaledown,True,False,,,0.0773,0.0,0.058,openrouter,0.0464,openrouter,ScaleDown,,,,,,,,,,,,scaledown/extract,,global
+scaledown/scaledown-extract-1,Extract-1,scaledown,True,,,,0.0773,0.0,0.058,vercel,0.058,vercel,scaledown,,,,,,,,,,,scaledown/scaledown-extract-1,,,global
+scaledown/scaledown-summarize-1,Summarize-1,scaledown,True,,,,0.0773,0.0,0.058,vercel,0.058,vercel,scaledown,,,,,,,,,,,scaledown/scaledown-summarize-1,,,global
+scaledown/summarize,Summarize,scaledown,True,False,,,0.0773,0.0,0.058,openrouter,0.0464,openrouter,ScaleDown,,,,,,,,,,,,scaledown/summarize,,global
+scaledown/toolcall,Toolcall,scaledown,True,,,,0.0,0.0,0.0,vercel,,,,,,,,,,,,,,scaledown/toolcall,,,global
+spacexai/grok-4.20-multi-agent,Grok 4.20 Multi-Agent,xai,True,False,,,1.9332,3.8664,2.4165,vercel,2.4165,vercel,xai,,,,,,,,,,,spacexai/grok-4.20-multi-agent,x-ai/grok-4.20-multi-agent,,global
+spacexai/grok-4.20-multi-agent-batch,Grok 4.20 Multi-Agent (Batch),xai,True,,,,1.5466,3.0931,1.9332,vercel,1.9332,vercel,,,,,,,,,,,,spacexai/grok-4.20-multi-agent-batch,,,global
+spacexai/grok-4.20-multi-agent-beta,Grok 4.20 Multi Agent Beta,xai,True,,,,1.9332,3.8664,2.4165,vercel,2.4165,vercel,xai,,,,,,,,,,,spacexai/grok-4.20-multi-agent-beta,,,global
+spacexai/grok-4.20-non-reasoning,Grok 4.20 Non-Reasoning,xai,True,,,,1.9332,3.8664,2.4165,vercel,2.4165,vercel,xai,,,,,,,,,,,spacexai/grok-4.20-non-reasoning,,,global
+spacexai/grok-4.20-non-reasoning-batch,Grok 4.20 Non-Reasoning (Batch),xai,True,,,,1.5466,3.0931,1.9332,vercel,1.9332,vercel,,,,,,,,,,,,spacexai/grok-4.20-non-reasoning-batch,,,global
+spacexai/grok-4.20-non-reasoning-beta,Grok 4.20 Beta Non-Reasoning,xai,True,,,,1.9332,3.8664,2.4165,vercel,2.4165,vercel,xai,,,,,,,,,,,spacexai/grok-4.20-non-reasoning-beta,,,global
+spacexai/grok-4.20-reasoning,Grok 4.20 Reasoning,xai,True,,,,1.9332,3.8664,2.4165,vercel,2.4165,vercel,xai,,,,,,,,,,,spacexai/grok-4.20-reasoning,,,global
+spacexai/grok-4.20-reasoning-batch,Grok 4.20 Reasoning (Batch),xai,True,,,,1.5466,3.0931,1.9332,vercel,1.9332,vercel,,,,,,,,,,,,spacexai/grok-4.20-reasoning-batch,,,global
+spacexai/grok-4.20-reasoning-beta,Grok 4.20 Beta Reasoning,xai,True,,,,1.9332,3.8664,2.4165,vercel,2.4165,vercel,xai,,,,,,,,,,,spacexai/grok-4.20-reasoning-beta,,,global
+spacexai/grok-4.3,Grok 4.3,xai,True,False,,,1.9332,3.8664,2.4165,vercel,2.4165,vercel,vertex,,,,,,,,,,,spacexai/grok-4.3,x-ai/grok-4.3,,global
+spacexai/grok-4.3-batch,Grok 4.3 (Batch),xai,True,,,,1.5466,3.0931,1.9332,vercel,1.9332,vercel,,,,,,,,,,,,spacexai/grok-4.3-batch,,,global
+spacexai/grok-4.5,Grok 4.5,xai,True,False,,,3.0931,9.2793,4.6397,vercel,4.6397,vercel,xai,,,,,,,,,,,spacexai/grok-4.5,x-ai/grok-4.5,,global
+spacexai/grok-4.6,Grok 4.6,xai,True,False,,,3.0931,9.2793,4.6397,vercel,4.6397,vercel,bedrock,,,,,,,,,,,spacexai/grok-4.6,x-ai/grok-4.6,,global
+stealth/glyph-cluster,Glyph Cluster,stealth,True,,,,0.0,0.0,0.0,vercel,,,,,,,,,,,,,,stealth/glyph-cluster,,,global
+stepfun/step-3.7-flash,Step 3.7 Flash,stepfun,True,True,,,0.3093,1.7785,0.6766,vercel,0.6766,vercel,stepfun,,,,,,,,,,,stepfun/step-3.7-flash,stepfun/step-3.7-flash,,global
+stepfun/step-5-preview,Step 5 Preview,stepfun,True,,,,1.5466,4.1757,2.2038,vercel,2.2038,vercel,stepfun,,,,,,,,,,,stepfun/step-5-preview,,,global
+subquadratic/subq-savant-1.4,SubQ Savant 1.4,subquadratic,True,,,,0.0,0.0,0.0,vercel,,,,,,,,,,,,,,subquadratic/subq-savant-1.4,,,global
+tencent/hy-mt2-1.8b,Hy-MT2-1.8B,tencent,True,True,,,0.068,0.2737,0.1195,openrouter,0.1195,openrouter,Tencent,,,,,,,,,,,,tencent/hy-mt2-1.8b,,global
+tencent/hy-mt2-30b-a3b,Hy-MT2-30B-A3B,tencent,True,True,,,0.1144,0.4562,0.1999,openrouter,0.1999,openrouter,Tencent,,,,,,,,,,,,tencent/hy-mt2-30b-a3b,,global
+tencent/hy-mt2-7b,Hy-MT2-7B,tencent,True,True,,,0.1144,0.4562,0.1999,openrouter,0.1999,openrouter,Tencent,,,,,,,,,,,,tencent/hy-mt2-7b,,global
+tencent/hy-mt2-lite,Tencent Hy-MT2-Lite,tencent,True,,,,0.068,0.2737,0.1195,vercel,0.1195,vercel,tencent,,,,,,,,,,,tencent/hy-mt2-lite,,,global
+tencent/hy-mt2-plus,Tencent Hy-MT2-Plus,tencent,True,,,,0.1144,0.4562,0.1999,vercel,0.1999,vercel,tencent,,,,,,,,,,,tencent/hy-mt2-plus,,,global
+tencent/hy-mt2-pro,Tencent Hy-MT2-Pro,tencent,True,,,,0.1144,0.4562,0.1999,vercel,0.1999,vercel,tencent,,,,,,,,,,,tencent/hy-mt2-pro,,,global
+tencent/hy3,Tencent Hy3,tencent,True,,,,0.2165,0.897,0.3866,vercel,0.3573,vercel,tencent,,,,,,,,,,,tencent/hy3,,,global
+tencent/hy4-preview,Tencent Hy4 Preview,tencent,True,,,,1.2898,3.8679,1.9343,vercel,1.9343,vercel,tencent,,,,,,,,,,,tencent/hy4-preview,,,global
+thedrummer/cydonia-24b-v4.1,Cydonia 24B V4.1,thedrummer,True,True,,,0.464,0.7733,0.5413,openrouter,0.5413,openrouter,Parasail,,,,,,,,,,,,thedrummer/cydonia-24b-v4.1,,global
+thedrummer/skyfall-36b-v2,Skyfall 36B V2,thedrummer,True,True,,,0.8506,1.2372,0.9473,openrouter,0.9473,openrouter,Parasail,,,,,,,,,,,,thedrummer/skyfall-36b-v2,,global
+thedrummer/unslopnemo-12b,UnslopNemo 12B,thedrummer,True,True,,,0.6186,0.6186,0.6186,openrouter,0.6186,openrouter,Parasail,,,,,,,,,,,,thedrummer/unslopnemo-12b,,global
+thinkingmachines/inkling,Inkling,thinkingmachines,True,True,,,1.8559,7.7328,3.3251,openrouter,,,,3.3251,Modal,nvfp4,,,,,,,,,thinkingmachines/inkling,,global
+thinkingmachines/inkling-small,Inkling Small,thinkingmachines,True,True,,,0.6959,1.8559,0.9859,vercel,0.8119,vercel,thinkingmachines,0.9859,DeepInfra,fp4,,,,,,,,thinkingmachines/inkling-small,thinkingmachines/inkling-small,,global
+tngtech/deepseek-r1t2-chimera,DeepSeek R1T2 Chimera,tngtech,True,True,,,1.5466,4.0597,2.1748,openrouter,,,,2.1748,Featherless,fp4,,,,,,,,,tngtech/deepseek-r1t2-chimera,,global
+upstage/solar-pro-4-contributor,Solar Pro 4 Contributor,upstage,True,False,,,0.464,1.8559,0.8119,openrouter,0.2436,openrouter,Upstage,,,,,,,,,,,,upstage/solar-pro-4-contributor,,global
+upstage/solar-pro4,Solar Pro 4,upstage,True,False,,,0.464,1.8559,0.8119,openrouter,0.406,openrouter,Upstage,,,,,,,,,,,,upstage/solar-pro4,,global
+writer/palmyra-x5,Palmyra X5,writer,True,False,,,0.9279,9.2793,3.0158,openrouter,3.0158,openrouter,Amazon Bedrock,,,,,,,,,,,,writer/palmyra-x5,,global
+x-ai/grok-4.20,Grok 4.20,xai,True,False,,,1.9332,3.8664,2.4165,openrouter,2.4165,openrouter,xAI,,,,,,,,,,,,x-ai/grok-4.20,,global
+xiaomi/mimo-v2.6-flash,MiMo V2.6 Flash,xiaomi,True,True,,,0.2165,0.433,0.2706,vercel,0.2165,vercel,boundless,,,,,,,,,,,xiaomi/mimo-v2.6-flash,xiaomi/mimo-v2.6-flash,,global
+xiaomi/mimo-v2.6-flash-mopd,MiMo-V2.6-Flash-MOPD,xiaomi,True,True,,,0.7733,1.5466,0.9666,openrouter,0.9666,openrouter,Featherless,,,,,,,,,,,,xiaomi/mimo-v2.6-flash-mopd,,global
+xiaomi/mimo-v2.6-pro-ultraspeed,MiMo V2.6 Pro UltraSpeed,xiaomi,True,False,,,6.7275,13.455,8.4094,vercel,8.4094,vercel,xiaomi,,,,,,,,,,,xiaomi/mimo-v2.6-pro-ultraspeed,xiaomi/mimo-v2.6-pro-ultraspeed,,global
+z-ai/glm-4.6v,GLM 4.6V,zai,True,True,,,0.464,1.3919,0.6959,openrouter,0.6959,openrouter,Z.AI,,,,,,,,,,,,z-ai/glm-4.6v,,global
+z-ai/glm-5.3-prime,GLM 5.3 Prime,zai,True,False,,,2.5982,8.1658,3.9901,openrouter,3.9901,openrouter,Alibaba,,,,,,,,,,,,z-ai/glm-5.3-prime,,global
+zai/glm-4.5,GLM 4.5,zai,True,,,,0.9279,3.4024,1.5466,vercel,1.5466,vercel,zai,,,,,,,,,,,zai/glm-4.5,,,global
+zai/glm-4.5-air,GLM 4.5 Air,zai,True,True,,,0.3093,1.7012,0.6573,vercel,0.4949,openrouter,SiliconFlow,,,,,,,,,,,zai/glm-4.5-air,z-ai/glm-4.5-air,,global
+zai/glm-4.5v,GLM 4.5V,zai,True,,,,0.9279,2.7838,1.3919,vercel,1.3919,vercel,zai,,,,,,,,,,,zai/glm-4.5v,,,global
+zai/glm-4.6,GLM 4.6,zai,True,True,,,0.9279,3.4024,1.5466,vercel,1.4886,vercel,novita,1.3532,deepinfra,fp4,,,,,,,,zai/glm-4.6,z-ai/glm-4.6,,global
+zai/glm-4.7,GLM 4.7,zai,True,True,,,0.9279,3.4024,1.5466,vercel,1.5466,vercel,bedrock,1.1406,deepinfra,fp4,,,,,,,,zai/glm-4.7,z-ai/glm-4.7,,global
+zai/glm-4.7-flash,GLM 4.7 Flash,zai,True,True,,,0.1083,0.6186,0.2358,vercel,0.2248,openrouter,Cloudflare,,,,,,,,,,,zai/glm-4.7-flash,z-ai/glm-4.7-flash,,global
+zai/glm-4.7-flashx,GLM 4.7 FlashX,zai,True,,,,0.0928,0.6186,0.2242,vercel,0.2242,vercel,zai,,,,,,,,,,,zai/glm-4.7-flashx,,,global
+zai/glm-5,GLM 5,zai,True,True,,,1.5466,4.949,2.3972,vercel,1.4383,openrouter,StreamLake,,,,,,,,,,,zai/glm-5,z-ai/glm-5,,global
+zai/glm-5-turbo,GLM 5 Turbo,zai,True,,,,1.8559,6.1862,2.9384,vercel,2.9384,vercel,zai,,,,,,,,,,,zai/glm-5-turbo,,,global
+zai/glm-5.1,GLM 5.1,zai,True,True,,,2.1652,6.8048,3.3251,vercel,2.2309,openrouter,Chutes,,,,,,,,,,,zai/glm-5.1,z-ai/glm-5.1,,global
+zai/glm-5.2,GLM 5.2,zai,True,True,,,2.1652,6.8048,3.3251,vercel,1.3194,openrouter,StreamLake,1.3484,deepinfra,fp4,,,,,,,,zai/glm-5.2,z-ai/glm-5.2,,global
+zai/glm-5.2-fast,GLM 5.2 Fast,zai,True,,,,4.3303,13.6097,6.6502,vercel,4.9876,vercel,baseten,,,,,,,,,,,zai/glm-5.2-fast,,,global
+zai/glm-5.3,GLM 5.3,zai,True,True,,,2.1652,6.8048,3.3251,vercel,0.8003,vercel,relace,0.5913,Relace,fp4,,,,,,,,zai/glm-5.3,z-ai/glm-5.3,,global
+zai/glm-5.3-fast,GLM 5.3 Fast,zai,True,,,,3.2478,10.2072,4.9876,vercel,4.9876,vercel,baseten,,,,,,,,,,,zai/glm-5.3-fast,,,global
+zai/glm-5.3-flashx,GLM 5.3 FlashX,zai,True,False,,,0.5722,1.9332,0.9125,vercel,0.9125,vercel,zai,,,,,,,,,,,zai/glm-5.3-flashx,z-ai/glm-5.3-flashx,,global
+zai/glm-5.3-flashx-legal,GLM 5.3 FlashX Legal,zai,True,False,,,0.5722,1.9332,0.9125,vercel,0.9125,vercel,zai,,,,,,,,,,,zai/glm-5.3-flashx-legal,z-ai/glm-5.3-flashx-legal,,global
+zai/glm-5v-turbo,GLM 5V Turbo,zai,True,False,,,1.8559,6.1862,2.9384,vercel,2.9384,vercel,zai,,,,,,,,,,,zai/glm-5v-turbo,z-ai/glm-5v-turbo,,global
